@@ -4424,7 +4424,7 @@
       "Math"
     ],
     "note": "Checks whether a year is a leap year using divisibility rules for 4, 100, and 400.",
-    "lines": 11,
+    "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice279.py",
     "path": "solutions/python/practice279.py"
