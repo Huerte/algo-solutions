@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Converts characters at even indices to uppercase and odd indices to lowercase, restarting the pattern for each word.
 def to_weird_case(words):
+    """Return the words joined by spaces, with each word's even-indexed characters uppercased and odd-indexed characters lowercased."""
     res = []
     for word in words.split():
         temp = []
