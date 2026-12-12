@@ -5,4 +5,5 @@
 
 class Solution(object):
     def kidsWithCandies(self, candies, extraCandies):
+        """Return a list of booleans, one per kid, indicating whether that kid has the greatest number of candies after receiving all extra candies."""
         return [(num + extraCandies) >= max(candies) for num in candies]
