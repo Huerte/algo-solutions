@@ -8431,7 +8431,7 @@
       "Strings"
     ],
     "note": "Decodes string by extracting characters at even indices",
-    "lines": 14,
+    "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice69.py",
     "path": "solutions/python/practice69.py"
