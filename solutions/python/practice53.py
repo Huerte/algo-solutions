@@ -13,6 +13,7 @@
 # Status: ✅ SOLVED
 
 def two_sum(arr, target):
+    """Return indices of two numbers that add up to target, or an empty list if none exist."""
     if not arr or len(arr) < 2:
         return []
     
