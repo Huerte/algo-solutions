@@ -9,6 +9,7 @@
 # Status: ✅ SOLVED
 
 def string_jump_decoder(s):
+    """Return the string formed by the characters at even indices."""
     if not s:
         return ""
     return s[::2]
