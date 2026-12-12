@@ -13,6 +13,7 @@
 # Status: ✅ SOLVED
 
 def sum_multiples_3_5(limit):
+    """Return the sum of all multiples of 3 or 5 below limit."""
     if limit <= 0:
         return 0
     
