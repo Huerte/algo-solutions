@@ -14,6 +14,7 @@
 # Status: ✅ SOLVED
 
 def is_prime(n):
+    """Return True if n is prime, otherwise return False."""
     if n < 2:
         return False
     if n == 2:
