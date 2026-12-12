@@ -2931,7 +2931,7 @@
       "Strings"
     ],
     "note": "Converts characters at even indices to uppercase and odd indices to lowercase, restarting the pattern for each word.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice209.py",
     "path": "solutions/python/practice209.py"
