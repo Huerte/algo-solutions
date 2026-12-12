@@ -1135,7 +1135,7 @@
       "Math"
     ],
     "note": "Adds two numbers represented by linked lists in reverse digit order.",
-    "lines": 81,
+    "lines": 82,
     "hasTest": true,
     "testPath": "tests/python/test_practice125.py",
     "path": "solutions/python/practice125.py"
