@@ -1616,7 +1616,7 @@
       "Math"
     ],
     "note": "Checks whether each kid can have the greatest number of candies after receiving all extra candies.",
-    "lines": 8,
+    "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice148.py",
     "path": "solutions/python/practice148.py"
