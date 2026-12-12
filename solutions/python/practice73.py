@@ -27,6 +27,7 @@ def is_prime(n):
     return True
 
 def nth_prime(n):
+    """Return the nth prime number (1-indexed), or None for n <= 0."""
     if n <= 0:
         return None
     
