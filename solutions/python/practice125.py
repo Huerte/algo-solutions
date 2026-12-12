@@ -31,6 +31,7 @@ def to_list(list_node):
 
 # 1st edition
 def add_two_numbers(node1, node2):
+    """Add two non-negative integers represented as reverse-order linked lists and return the sum list."""
 
     res = []
 
