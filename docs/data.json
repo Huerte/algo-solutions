@@ -1365,7 +1365,7 @@
       "General"
     ],
     "note": "Finds the maximum number of substrings with distinct starting characters.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice136.py",
     "path": "solutions/python/practice136.py"
