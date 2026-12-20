@@ -6,6 +6,7 @@
 # CONFUSE
 
 def insert_interval(intervals, new_interval):
+    """Insert a new interval into sorted non-overlapping intervals and merge overlaps."""
 
     res = []
 
