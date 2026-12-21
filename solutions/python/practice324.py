@@ -1,6 +1,8 @@
 # Problem: Sum of Values at Indices With K Set Bits
 # Source: https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/
 # Difficulty: Easy
+# Topic: Bit Manipulation
+# Note: Sums values whose index has k set bits.
 
 class Solution:
     def sumIndicesWithKSetBits(self, nums, k) -> int:
