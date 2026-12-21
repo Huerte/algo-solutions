@@ -5,6 +5,7 @@
 
 class Solution(object):
     def countAsterisks(self, s):
+        """Count asterisks outside pairs of vertical bars in s."""
         if '*' not in s:
             return 0
         elif '|' not in s:
