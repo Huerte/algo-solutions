@@ -1,6 +1,8 @@
 # Problem: Max Consecutive Ones
 # Source: https://leetcode.com/problems/max-consecutive-ones/
 # Difficulty: Easy
+# Topic: Arrays
+# Note: Collects each run of ones and returns the longest.
 
 class Solution:
     def findMaxConsecutiveOnes(self, nums) -> int:
