@@ -1,6 +1,8 @@
 # Problem: Stressful Subject
 # Source: https://py.checkio.org/en/mission/stressful-subject/
 # Difficulty: Simple
+# Topic: Strings
+# Note: Checks caps, trailing !!!, and red-flag words.
 
 
 def is_stressful(subj: str) -> bool:
