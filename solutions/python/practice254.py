@@ -1,6 +1,8 @@
 # Problem: Coin Change (Minimum Coins)
 # Source: https://leetcode.com/problems/coin-change/
 # Difficulty: Medium
+# Topic: Greedy
+# Note: Takes the largest coin not exceeding the remainder.
 
 def change(n):
     coins = [50, 20, 10, 5, 1]
