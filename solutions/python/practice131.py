@@ -5,6 +5,7 @@
 # Note: Traverse each side between the top, down, left, and right boundaries, shrinking a boundary after each side.
 
 def spiral_matrix_list(arr):
+    """Return the elements of a matrix in clockwise spiral order."""
     
     res = []
 
