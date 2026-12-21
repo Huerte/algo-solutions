@@ -1,6 +1,8 @@
 # Problem: FizzBuzz with Twist
 # Source: https://leetcode.com/problems/fizz-buzz/
 # Difficulty: Easy
+# Topic: Math
+# Note: Appends Fizz/Buzz/Pop for multiples of 3/5/7.
 
 def fizzbuzzpop(n):
     res = ""
