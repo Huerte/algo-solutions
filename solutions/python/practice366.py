@@ -1,6 +1,8 @@
 # Problem: Reverse Bits
 # Source: https://leetcode.com/problems/reverse-bits/
 # Difficulty: Easy
+# Topic: Bit Manipulation
+# Note: Reverses the zero-padded 32-bit binary string.
 
 class Solution(object):
     def reverseBits(self, n):
