@@ -1,6 +1,8 @@
 # Problem: Counting Valleys
 # Source: https://www.hackerrank.com/challenges/counting-valleys/problem
 # Difficulty: Easy
+# Topic: Implementation
+# Note: Counts returns to sea level from below on an up step.
 
 def countingValleys(steps, path):
     
