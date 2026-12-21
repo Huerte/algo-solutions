@@ -1,5 +1,5 @@
 # Problem: Check if All Arrays Have Same Elements
-# Source: 
+# Source: Custom (Community Practice)
 # Difficulty: Easy
 # Note: Solves the Check if All Arrays Have Same Elements problem
 # Description:
