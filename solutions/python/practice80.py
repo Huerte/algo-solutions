@@ -1,5 +1,6 @@
 # Problem: Check if All Arrays Have Same Elements
 # Source: 
+# Difficulty: Easy
 # Note: Solves the Check if All Arrays Have Same Elements problem
 # Description:
 # Given a list of arrays, determine if all arrays contain the same elements (regardless of order).
