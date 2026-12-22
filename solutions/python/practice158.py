@@ -5,6 +5,7 @@
 
 class Solution:
     def hasDuplicate(self, nums) -> bool:
+        """Check whether any value occurs more than once."""
         return len(nums) != len(set(nums))
 
 s = Solution()
