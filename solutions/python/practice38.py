@@ -5,6 +5,17 @@
 
 class ListNode:
     def __init__(self, val=0, next=None):
+        """
+        Merges two sorted linked lists into one sorted linked list.
+
+        Args:
+            list1: Head of the first sorted linked list.
+            list2: Head of the second sorted linked list.
+
+        Returns:
+            Head of the merged sorted linked list, or None
+            if either input list is empty.
+        """
         self.val = val
         self.next = next
 

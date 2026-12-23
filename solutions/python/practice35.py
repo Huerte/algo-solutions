@@ -4,6 +4,9 @@
 # Note: Rounds student grades up to the next multiple of 5 when the difference is less than 3, provided the grade is at least 38.
 
 def gradingStudents(grades):
+    """Rounds grades to the nearest higher multiple of 5 if the
+    difference is less than 3. Grades of 40 or below remain unchanged.
+"""
     arr = []
     for grade in grades:
         if grade <= 40:

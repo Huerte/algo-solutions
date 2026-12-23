@@ -17,6 +17,17 @@
 # Status: ✅ SOLVED
 
 def betterDays(days):
+    """
+    Finds how many days to wait until a higher value occurs.
+
+    Args:
+        days: A list of daily values.
+
+    Returns:
+        A list containing the number of days until a higher
+        value occurs, or 0 if no higher value exists.
+    """
+
     if not days:
         return []
         
@@ -29,6 +40,7 @@ def betterDays(days):
             if days[i] < days[j]:
                 results[i] = j - i
                 not_lucky = False
+     
                 break
         if not_lucky:
             results[i] = 0

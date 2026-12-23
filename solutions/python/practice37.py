@@ -10,6 +10,16 @@ class ListNode:
 
 class Solution:
     def addTwoNumbers(self, l1, l2):
+        """
+        Adds two numbers represented by linked lists in reverse order.
+
+        Args:
+            l1: Head of the first linked list.
+            l2: Head of the second linked list.
+
+        Returns:
+            Head of a new linked list containing the sum in reverse order.
+        """
 
         head = ListNode()
         carry = 0

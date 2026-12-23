@@ -7,6 +7,16 @@ from collections.abc import Iterable
 from collections import Counter
 
 def frequency_sorting(numbers: list[int]) -> Iterable[int]:
+    """
+    Sorts numbers by their frequency in descending order.
+    Numbers with the same frequency are sorted in ascending order.
+
+    Args:
+        numbers: A list of integers.
+
+    Returns:
+        A list of integers sorted by frequency.
+    """
     count = Counter(numbers)
     res = []
     
