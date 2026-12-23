@@ -38,6 +38,7 @@ import math
 #     return sum(totalSum)
 
 def sumAlternatingDigit(n):
+    """Return the alternating digit sum of n, starting positive from the left."""
     sign = -1
     if len(str(n)) % 2 != 0:
         sign *= -1
