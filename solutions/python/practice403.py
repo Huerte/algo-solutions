@@ -4,7 +4,7 @@
 # Note: Finds the first pair of numbers, from left to right, that adds up to the target sum.
 
 def sum_pairs(ints, s):
-    
+    """Return the first pair of integers from ints that add up to s."""
     seen = set()
     
     for num in ints:
