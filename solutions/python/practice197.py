@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Validates the order and matching of parentheses, square brackets, and curly braces using stack and string-replacement approaches.
 def valid_braces(string):
+    """Return True if all parentheses, brackets, and braces in string are properly matched."""
     brace = {
         '}': '{',
         ']': '[',
