@@ -1,5 +1,7 @@
 # Problem: Generate Palindrome ASCII
-# Source:
+# Source: Custom (Community Practice)
+# Difficulty: Easy
+# Topic: strings, bit-manipulation
 # Note: Generates ASCII palindromic bit-strings; falls back to a provably valid result
 
 import random
