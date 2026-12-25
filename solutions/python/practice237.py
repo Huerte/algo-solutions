@@ -1,5 +1,6 @@
 # Problem: Character Year Count Mapping
 # Source: 
+# Difficulty: Easy
 # Note: Maps letter frequencies to indexed years
 n = int(input())
 c = {}
