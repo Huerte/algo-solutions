@@ -5,6 +5,7 @@
 # Note: Ranks distinct values by abs(value) - abs(target), sorts by that rank, and sums the first three.
 
 def three_sum(arr, target):
+    """Return the sum of the three distinct values ranked closest by abs(value) - abs(target)."""
 
     nums = {}
 
