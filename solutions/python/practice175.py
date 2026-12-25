@@ -5,6 +5,7 @@
 import re
 
 def replace(match):
+    """Replace matched logical operator tokens '&&' and '||' with 'and' and 'or'."""
     op = match.group(0)
     return "or" if op == "||" else "and"
 
