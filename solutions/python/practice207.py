@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Generates a Mexican wave by capitalizing one alphabetic character at a time while preserving spaces.
 def wave(people):
+    """Generate a Mexican wave by capitalizing one alphabetic character at a time."""
     arr = []
     for i in range(len(people)):
         if not people[i].isalpha():
