@@ -3,6 +3,7 @@
 # Difficulty: Easy
 # Note: Sorts people by age and formats their names with Mr. or Ms. using a decorator.
 def person_lister(f):
+    """Sort people by age and apply formatter f to each entry."""
     def inner(people):
         people.sort(key=lambda x: int(x[2]))
         return [f(p) for p in people]
