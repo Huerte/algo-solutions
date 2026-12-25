@@ -1349,7 +1349,7 @@
       "Sorting"
     ],
     "note": "Ranks distinct values by abs(value) - abs(target), sorts by that rank, and sums the first three.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice134.py",
     "path": "solutions/python/practice134.py",
@@ -1999,7 +1999,7 @@
       "General"
     ],
     "note": "Returns the first three rows of the employees DataFrame using Pandas iloc",
-    "lines": 9,
+    "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice166.py",
     "path": "solutions/python/practice166.py",
@@ -2161,7 +2161,7 @@
       "General"
     ],
     "note": "Sorts people by age and formats their names with Mr. or Ms. using a decorator.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice174.py",
     "path": "solutions/python/practice174.py",
@@ -2181,7 +2181,7 @@
       "Strings"
     ],
     "note": "Replaces && with and and || with or when surrounded by spaces using regular expressions.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice175.py",
     "path": "solutions/python/practice175.py",
@@ -2569,7 +2569,7 @@
       "General"
     ],
     "note": "Uses a function with a default argument and nested function calls to generate repeated \"Ho\" greetings.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice192.py",
     "path": "solutions/python/practice192.py",
@@ -2589,7 +2589,7 @@
       "General"
     ],
     "note": "Calculates the total transaction value while supporting cancellation of the most recent purchase of each item.",
-    "lines": 39,
+    "lines": 40,
     "hasTest": true,
     "testPath": "tests/python/test_practice193.py",
     "path": "solutions/python/practice193.py",
@@ -2855,7 +2855,7 @@
       "Strings"
     ],
     "note": "Calculates the total score of words based on whether each word contains an even or odd number of vowels.",
-    "lines": 24,
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice205.py",
     "path": "solutions/python/practice205.py",
@@ -2895,7 +2895,7 @@
       "General"
     ],
     "note": "Generates a Mexican wave by capitalizing one alphabetic character at a time while preserving spaces.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice207.py",
     "path": "solutions/python/practice207.py",
@@ -2915,7 +2915,7 @@
       "Stack & Queue"
     ],
     "note": "Calculates the total checkout time by assigning each customer to the till with the minimum accumulated time.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice208.py",
     "path": "solutions/python/practice208.py",
@@ -5018,13 +5018,14 @@
     "problemKey": "title:not in place",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "General"
+      "Strings",
+      "Linear Search"
     ],
-    "note": "Checks positions not in original sorted place",
-    "lines": 15,
+    "note": "Iterates through the string and prints the first uppercase letter whose alphabet index is smaller than the previous letter's index. Time Complexity: O(n) (since alp.index() searches a fixed 26-letter list, O(26) = O(1)) Space Complexity: O(1) (fixed 26-letter alphabet list)",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice308.py",
     "path": "solutions/python/practice308.py",

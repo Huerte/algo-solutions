@@ -6,4 +6,5 @@
 import pandas as pd
 
 def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
+    """Return the first three rows of the employees DataFrame."""
     return employees.iloc[0:3]

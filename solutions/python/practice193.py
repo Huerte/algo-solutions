@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Calculates the total transaction value while supporting cancellation of the most recent purchase of each item.
 def calculate(price_dict, transaction):
+    """Calculate total transaction value while handling per-item cancellations."""
     stacks = {k: [] for k in price_dict}
     
     i = 0

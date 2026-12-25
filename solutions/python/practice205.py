@@ -3,6 +3,7 @@
 # Difficulty: Medium
 # Note: Calculates the total score of words based on whether each word contains an even or odd number of vowels.
 def is_vowel(letter):
+    """Return True if letter is a vowel (including 'y')."""
     return letter in ['a', 'e', 'i', 'o', 'u', 'y']
 
 def score_words(words):

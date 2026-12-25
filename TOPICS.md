@@ -13,18 +13,18 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (76)
 - [Sorting & Search](#sorting--search) (11)
-- [String](#string) (100)
+- [String](#string) (101)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (117)
+- [Unclassified](#unclassified) (116)
 
 ## Difficulty Breakdown
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 231
+- **Easy**: 232
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 28
+- **Unspecified**: 27
 
 ## Array
 
@@ -314,6 +314,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Most frequently used words in a text | python | Hard (4 kyu) | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Strings | python | Medium | [practice311.py](solutions/python/practice311.py) | Complete |
 | Mumbling | python | Easy (7 kyu) | [practice438.py](solutions/python/practice438.py) | Complete |
+| Not In Place | python | Easy | [practice308.py](solutions/python/practice308.py) | Complete |
 | Number of Lines To Write String | python | Easy | [practice276.py](solutions/python/practice276.py) | Complete |
 | Palindrome Number | python | Easy | [practice417.py](solutions/python/practice417.py) | Complete |
 | Permutation Difference between Two Strings | python | Easy | [practice147.py](solutions/python/practice147.py) | Complete |
@@ -458,7 +459,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | N-Queens II | c | Hard | [practice1.c](solutions/c/practice1.c) | Complete |
 | N-Queens II (count solutions) | python | Hard | [practice1.py](solutions/python/practice1.py) | Complete |
 | Nearest Value | python | Easy (Elementary+) | [practice74.py](solutions/python/practice74.py) | Complete |
-| Not In Place | python | Unspecified | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Pair of Gloves | python | Medium (6 kyu) | [practice385.py](solutions/python/practice385.py) | Complete |
 | Permutation Sequence | python | Hard | [practice13.py](solutions/python/practice13.py) | Complete |
 | Persistent Bugger. | python | Medium (6 kyu) | [practice75.py](solutions/python/practice75.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 51
+**Total needing attention:** 50
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -508,7 +508,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
