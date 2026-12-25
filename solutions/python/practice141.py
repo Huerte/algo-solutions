@@ -1,5 +1,6 @@
 # Problem: Generate Permutations
 # Source: 
+# Difficulty: Easy
 # Note: Generates all permutations of a list using itertools
 from itertools import permutations
 
