@@ -1532,7 +1532,7 @@
       "Backtracking"
     ],
     "note": "Generates all possible subsets of an array using an iterative approach.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice143.py",
     "path": "solutions/python/practice143.py",
@@ -8334,7 +8334,7 @@
       "Math"
     ],
     "note": "Repeatedly sums the digits of a number until a single digit remains. Description: Given a positive integer, repeatedly sum its digits until you get a single digit. This is also known as the digital root of a number.",
-    "lines": 30,
+    "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice78.py",
     "path": "solutions/python/practice78.py",
@@ -8395,7 +8395,7 @@
       "Math"
     ],
     "note": "Solves the Fibonacci Number problem Description: The Fibonacci numbers, commonly denoted F(n) form a sequence, called the Fibonacci sequence, such that each number is the sum of the two preceding ones, starting from 0 and 1. That is, F(0) = 0, F(1) = 1, F(n) = F(n - 1) + F(n - 2) for n > 1. Given n, calculate F(n).",
-    "lines": 45,
+    "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice81.py",
     "path": "solutions/python/practice81.py",
@@ -8415,7 +8415,7 @@
       "General"
     ],
     "note": "Solves the Pow(x, n) problem Description: Implement pow(x, n), which calculates x raised to the power n (i.e., x^n).",
-    "lines": 37,
+    "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice82.py",
     "path": "solutions/python/practice82.py",
