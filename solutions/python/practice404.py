@@ -1,5 +1,6 @@
 # Problem: Shortest Escape Path
-# Source: 
+# Source: Practice problem
+# Difficulty: Medium
 # Note: Finds shortest escape path using BFS
 from collections import deque
 
