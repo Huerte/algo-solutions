@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 238
+- **Easy**: 239
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 21
+- **Unspecified**: 20
 
 ## Array
 
@@ -250,7 +250,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Merge Two Sorted Lists | java | Easy | [practice7.java](solutions/java/practice7.java) | Complete |
 | Merge Two Sorted Lists | python | Easy | [practice38.py](solutions/python/practice38.py) | Complete |
 | Print in Order | python | Easy | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
-| Rank Records | python | Unspecified | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Rank Records | python | Easy | [practice418.py](solutions/python/practice418.py) | Complete |
 | Relative Ranks | python | Easy | [practice226.py](solutions/python/practice226.py) | Complete |
 | Sort 0s, 1s and 2s | python | Medium | [practice343.py](solutions/python/practice343.py) | Complete |
 | Sort by binary ones | python | Easy (7 kyu) | [practice194.py](solutions/python/practice194.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 46
+**Total needing attention:** 45
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -532,7 +532,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Shortest Escape Path | python | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
-| Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
