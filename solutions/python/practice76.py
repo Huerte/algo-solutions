@@ -16,6 +16,7 @@
 
 class Solution(object):
     def mySqrt(self, x):
+        """Return the integer square root of a non-negative integer x."""
         if x == 0 or x == 1:
             return x
             
