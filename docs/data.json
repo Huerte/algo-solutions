@@ -7221,14 +7221,14 @@
     "problemKey": "title:character frequency counter",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Hash Table",
       "Strings"
     ],
-    "note": "",
-    "lines": 18,
+    "note": "Counts case-insensitive non-space character frequencies using Counter.",
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice415.py",
     "path": "solutions/python/practice415.py",
@@ -7283,13 +7283,13 @@
     "problemKey": "title:rank records",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Sorting"
     ],
     "note": "Sorts records by descending score, then by name.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice418.py",
     "path": "solutions/python/practice418.py",
@@ -8030,7 +8030,7 @@
       "Strings"
     ],
     "note": "Solves the Backspace String Compare problem Description: Given two strings s and t, return true if they are equal when both are typed into empty text editors. '#' means a backspace character. Note that after backspacing an empty text, the text will continue empty.",
-    "lines": 52,
+    "lines": 53,
     "hasTest": true,
     "testPath": "tests/python/test_practice58.py",
     "path": "solutions/python/practice58.py",
@@ -8111,7 +8111,7 @@
       "General"
     ],
     "note": "Returns the most expensive products from a list of dictionaries. Description: Given a limit and a list of dictionaries with \"name\" and \"price\" keys, return the top \"limit\" items with the highest prices, sorted from highest to lowest. Items with equal prices retain their input order.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice63.py",
     "path": "solutions/python/practice63.py",
