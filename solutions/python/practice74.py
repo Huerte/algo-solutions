@@ -17,6 +17,7 @@
 # Status: ✅ SOLVED
 
 def nearest_value(values: set[int], one: int) -> int:
+    """Return the value in values closest to one, breaking ties by the smaller number."""
     if len(values) == 1:
         return next(iter(values))
     elif one in values:
