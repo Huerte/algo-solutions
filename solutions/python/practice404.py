@@ -29,10 +29,10 @@ while queue:
         break
     
     for rw, rc in paths:
-        rd, cd = rd + rw, cd + rc
-        if 0 <= rd < r and 0 <= cd < c:
-            if grid[rd][cd] not in seen and grid[rd][cd] != '#':
-                seen.add((rd, cd))
-                queue.append((rd, cd, steps + 1))
+        nr, nc = rd + rw, cd + rc
+        if 0 <= nr < r and 0 <= nc < c:
+            if (nr, nc) not in seen and grid[nr][nc] != '#':
+                seen.add((nr, nc))
+                queue.append((nr, nc, steps + 1))
 else:
     print('NO PATH FOUND')
