@@ -13,6 +13,7 @@
 # Status: ✅ SOLVED
 
 def getMaxTwice(arr):
+    """Return the index of the largest element if it is at least twice all others, else -1."""
     if len(arr) <= 1:
         return -1
 
