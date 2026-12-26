@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 237
+- **Easy**: 238
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 22
+- **Unspecified**: 21
 
 ## Array
 
@@ -271,7 +271,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Calculate Digit Sum of a String | haskell | Easy | [practice1.hs](solutions/haskell/practice1.hs) | Complete |
 | Calculate Percentage of Letter in String | python | Easy | [practice102.py](solutions/python/practice102.py) | Complete |
 | CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Complete |
-| Character Frequency Counter | python | Unspecified | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
+| Character Frequency Counter | python | Easy | [practice415.py](solutions/python/practice415.py) | Complete |
 | Character Triangle Pattern | python | Unspecified | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Year Count Mapping | python | Easy | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 47
+**Total needing attention:** 46
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -531,7 +531,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Shortest Escape Path | python | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
