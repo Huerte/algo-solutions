@@ -1715,7 +1715,7 @@
       "Matrix"
     ],
     "note": "Finds the maximum value in every contiguous 3x3 submatrix.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice151.py",
     "path": "solutions/python/practice151.py",
