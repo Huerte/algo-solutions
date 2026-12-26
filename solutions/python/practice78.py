@@ -16,6 +16,7 @@
 import math
 
 def sum_digits(num: int) -> int:
+    """Compute the digital root of num by repeatedly summing its digits."""
     if num < 10:
         return num
     
