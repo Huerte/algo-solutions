@@ -5,6 +5,7 @@
 
 class Solution(object):
     def arrayPairSum(self, nums):
+        """Return the maximum sum of pair minimums after grouping elements of nums."""
         return sum(num for i, num in enumerate(sorted(nums)) if i % 2 == 0)
 
 s = Solution()
