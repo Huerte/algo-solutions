@@ -7969,7 +7969,7 @@
       "Arrays"
     ],
     "note": "Removes elements that occur only once while preserving the original order. Description: Given an array of integers, return a new array containing only the elements that appear more than once in the original array. The order of elements should be preserved.",
-    "lines": 31,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice55.py",
     "path": "solutions/python/practice55.py",
@@ -8050,7 +8050,7 @@
       "Arrays"
     ],
     "note": "Solves the Pascal's Triangle problem Description: Given an integer numRows, return the first numRows of Pascal's triangle. In Pascal's triangle, each number is the sum of the two numbers directly above it.",
-    "lines": 52,
+    "lines": 53,
     "hasTest": true,
     "testPath": "tests/python/test_practice60.py",
     "path": "solutions/python/practice60.py",
@@ -8071,7 +8071,7 @@
       "Greedy"
     ],
     "note": "Solves the Largest Number At Least Twice of Others problem Description: Given an array of integers, return the index of the largest element if it is at least twice as much as every other number in the array. If no such element exists, return -1.",
-    "lines": 33,
+    "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice61.py",
     "path": "solutions/python/practice61.py",
@@ -8091,7 +8091,7 @@
       "General"
     ],
     "note": "Counts how many times a sequence switches between increasing and decreasing. Description: Given a list of integers, count the number of times the direction changes from increasing to decreasing or vice versa. A direction change occurs when the sequence switches from going up to going down, or from going down to going up.",
-    "lines": 33,
+    "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice62.py",
     "path": "solutions/python/practice62.py",
