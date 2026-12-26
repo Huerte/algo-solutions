@@ -17,6 +17,7 @@
 # Status: ✅ SOLVED
 
 def create_phone_number(n):
+    """Format a list of 10 digits into a (XXX) XXX-XXXX phone number string."""
     if len(n) != 10 or max(n) > 9 or min(n) < 0:
         return ''
     
