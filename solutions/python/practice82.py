@@ -19,6 +19,7 @@
 # Status: ✅ SOLVED
 
 def myPow(x, n):
+    """Compute x raised to the integer power n."""
     if n == 0:
         return 1
     if n < 0:
