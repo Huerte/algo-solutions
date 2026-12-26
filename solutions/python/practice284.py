@@ -1,5 +1,6 @@
 # Problem: Punctuation Score
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Calculates total score of consecutive punctuation marks
 def punctuation_score(msg):
     punc = {
