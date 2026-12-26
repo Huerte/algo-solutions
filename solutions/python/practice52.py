@@ -19,6 +19,7 @@
 from math import sqrt
 
 def find_max_area_longest_diagonal(rectangles):
+    """Return the maximum area among rectangles with the longest diagonal."""
     if not rectangles:
         return 0
         
