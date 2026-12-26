@@ -22,7 +22,7 @@ If you prefer to watch instead of read:
 1. **Claim an issue:** Browse the [open issues](https://github.com/Huerte/algo-solutions/issues) and leave a comment on the one you want to work on so nobody else starts the same thing.
 2. **Fork the repo:** Click the **Fork** button at the top-right of this repository to create your own copy.
 3. **Create a branch:** Clone your fork locally (or use the GitHub website directly) and create a new branch for your changes.
-4. **Make your change:** Add your solution, documentation, or improvement.
+4. **Make your change:** Add your solution or documentation.
 5. **Open a Pull Request:** Commit your changes, push them to your fork, and open a Pull Request back to this repository.
 
 ---
@@ -54,44 +54,88 @@ algo-solutions/
 - **Lowercase folder names:** Always use a lowercase name for the language folder (e.g., `python`, `javascript`, `typescript`, `java`, `cpp`, `c`, `csharp`, `go`, `rust`, `kotlin`, `swift`, `php`, `ruby`).
 - **File numbering:** Look inside the language folder to find the highest `practice<n>` number currently there, and add `1`. Gaps in the numbering are normal, so don't fill them. If someone else's pull request takes your number first, rename your files to the next free one.
   - *Example:* If the highest file in `solutions/python/` is `practice440.py`, name your new file `practice441.py`.
-- **Check that it isn't solved yet:** Search the [website](https://huerte.github.io/algo-solutions/) first. CI rejects a second solution to the same problem in the same language; use an [improvement](#2-improving-an-existing-solution) instead.
+- **Check that it isn't solved yet:** Search the [website](https://huerte.github.io/algo-solutions/) first. CI rejects a second solution to the same problem in the same language; [add your own solution](#2-add-your-own-solution-to-an-existing-problem) instead.
 - **Adding a new language:** Don't see a folder for your language yet? Create it and name your file `practice1.<ext>` (for example, `solutions/javascript/practice1.js`). You'll be the very first contributor for that language!
 
 ---
 
-## 2. Improving an Existing Solution
+## 2. Add Your Own Solution to an Existing Problem
 
-Each problem has **1 main solution per language**. If you know a faster, shorter, or clearer way, you don't edit that file and you don't add a second `practice<n>`. You add your version next to it, in a file named after you:
+Already solved a problem that is here, or want to try one? Add **your own solution** next to the main one. It does not have to be faster or shorter. It only has to be yours and pass the test.
+
+### Where to look
+
+1. Open the [website](https://huerte.github.io/algo-solutions/) and pick a problem. The **Has a test** filter shows the easiest ones to start with.
+2. Note the file name of the solution in your language, for example `solutions/python/practice124.py`.
+3. Its test is in `tests/python/test_practice124.py`. It shows which function or class names your code needs.
+
+### What to do
+
+Pick the way that suits you. All three run the same test.
+
+**On the website (Python, JavaScript, TypeScript):** nothing to install.
+1. Open the problem, choose the language, and click **Write and test it here**.
+2. Write your code and click **Run test** until it passes.
+3. Enter your GitHub username and click **Submit on GitHub**. Commit the file there and open the pull request.
+
+A few tests can't run in a browser. The page tells you when that happens.
+
+**In GitHub Codespaces (every language):** a full editor in your browser, with everything installed. It uses your own free monthly Codespaces hours.
+1. Open the problem and click the Codespaces link. The first start takes a few minutes.
+2. Create your file: `python scripts/my_solution.py start solutions/<language>/practice<n>.<ext>`
+3. Write your code, then test it: `python scripts/my_solution.py test`
+4. Commit your file and open the pull request from the **Source Control** panel.
+
+**On your computer:** use the same two commands, and add `--user <your-github-username>` to the first one. You need Python, `pytest` for Python solutions, and the tools for your language.
+
+Your file is saved here:
 
 ```text
-solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>
+solutions/<language>/community/practice<n>/<your-github-username>.<ext>
 ```
 
-For example, if `octocat` improves `solutions/python/practice124.py`:
+For example, when `octocat` solves the problem in `solutions/python/practice124.py`:
 
 ```text
 solutions/python/
-├── practice124.py                    ← main solution, left as it is
-└── improvements/
+├── practice124.py                    ← main solution, do not touch
+└── community/
     └── practice124/
-        ├── octocat.py                ← octocat's version
-        └── another-user.py           ← someone else's version
+        ├── octocat.py                ← octocat's solution
+        └── another-user.py           ← someone else's solution
 ```
 
-Nobody else writes to your file, so any number of people can improve the same solution at the same time **without merge conflicts**.
+Start your file with a `Note:` comment that explains your approach:
 
-**The quickest way:** open the problem on the [website](https://huerte.github.io/algo-solutions/) and click **Submit an improvement**. GitHub opens a new file in the right folder with the current code filled in. Change the filename to your GitHub username, make your edits, and open the pull request.
+```python
+# Note: Uses a hash map to remember numbers already seen
+```
 
-### Rules for an improvement
-- **Say what is better.** Start the file with a `Note:` comment, such as `# Note: O(n) with a hash map instead of nested loops`. Problem, Source, and Difficulty come from the main solution, so you can leave them out. In PHP, put the note on the line after `<?php`.
-- **Keep the same function or class names** as the main solution. CI runs the main solution's test against your version, so you don't write a new test.
-- **One file per person per solution.** To improve your version later, edit your own file.
+Problem, Source, and Difficulty come from the main solution, so you can leave them out. In PHP, put the note on the line after `<?php`.
 
-Your version appears on the problem's page, where readers can compare it with the main solution.
+### Do
+
+- Write the code yourself.
+- Keep the **same function or class names** as the main solution, so its test can run yours.
+- Add **one file** per pull request. You don't need to claim an issue first, since nobody else writes to your file.
+- Edit your own file if you want to change your solution later.
+
+### Don't
+
+- Don't copy the main solution or someone else's. CI rejects the same code, even with different comments or spacing.
+- Don't edit, move, or delete `practice<n>` or other people's files.
+- Don't create a new `practice<n>` for a problem that is already solved in that language.
+- Don't keep `your-github-username` as the filename.
+
+### What the checks look for
+
+The filename and folder, the `Note:` line, that the code is not a copy, and that it passes the main solution's test. If that solution has no test yet, add `tests/<language>/test_practice<n>.<ext>` in the same pull request.
+
+**Solving it in a language that problem doesn't have yet?** That is a new solution, so follow [section 1](#1-how-to-name-and-place-a-solution-file).
 
 **Fixing a bug** in the main solution is different: edit `practice<n>` directly and explain the bug in your pull request.
 
-**For maintainers:** to promote an improvement, copy its code into `practice<n>`, keep the full header, and delete the improvement file.
+**For maintainers:** to promote a community solution, copy its code into `practice<n>`, keep the full header, and delete the community file.
 
 ---
 
@@ -194,7 +238,7 @@ A good PR title is short, clear, and tells reviewers what you did at a glance.
 ### Good PR Title Examples:
 - `Add Python solution for Two Sum (practice409)`
 - `Add JavaScript solution for Valid Palindrome (practice1)`
-- `Improve Python solution for Two Sum (practice124)`
+- `Add my own Python solution for Two Sum (practice124)`
 - `Add test for Trap Rain Water (practice423)`
 - `Docs: Add CONTRIBUTING.md for new contributors`
 - `Fix typo in README.md`

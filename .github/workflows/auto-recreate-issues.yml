@@ -87,7 +87,7 @@ jobs:
             // Titles of recurring contribution issues to keep open when completed
             const RECURRING_TITLES = new Set([
               "Add a one-line docstring to any Python solution (5 min)",
-              "Challenge: Make an Existing Solution Better (30 min)",
+              "Add your own solution to a problem that's already here (30 min)",
               "Translate an existing Python solution into another language",
               "Help document programming problem solutions - no coding required",
               "Be the first! Add a solution in a language this repo doesn't have yet",

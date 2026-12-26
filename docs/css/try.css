@@ -1,0 +1,123 @@
+.steps {
+    display: grid;
+    gap: 14px;
+    margin: 24px 0 0;
+    padding-left: 20px;
+}
+
+.steps li::marker {
+    color: var(--text-muted);
+}
+
+.field {
+    display: block;
+    margin-top: 28px;
+    font-weight: 600;
+}
+
+.field input {
+    display: block;
+    width: min(100%, 320px);
+    height: 38px;
+    margin-top: 6px;
+    padding-inline: 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--canvas);
+    font-weight: 400;
+}
+
+.primary-btn:disabled {
+    opacity: 0.45;
+}
+
+.problems-found {
+    margin-top: 10px;
+    padding-left: 18px;
+    list-style: disc;
+    color: var(--medium);
+    font-size: 14px;
+}
+
+.test-source {
+    margin-top: 28px;
+}
+
+.test-source summary {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.test-source pre {
+    max-height: 320px;
+    margin: 10px 0 0;
+    padding: 12px;
+    overflow: auto;
+    border-radius: 6px;
+    background: var(--canvas);
+    font: 13px/1.6 var(--font-code);
+    tab-size: 4;
+}
+
+.editor {
+    flex: 1 1 60%;
+    width: 100%;
+    min-height: 200px;
+    padding: 14px 16px;
+    border: 0;
+    outline-offset: -2px;
+    background: transparent;
+    color: var(--text);
+    font: 14px/1.6 var(--font-code);
+    tab-size: 4;
+    white-space: pre;
+    resize: none;
+}
+
+.result {
+    display: flex;
+    flex: 1 1 40%;
+    flex-direction: column;
+    min-height: 120px;
+    border-top: 1px solid var(--line);
+}
+
+.result-status {
+    padding: 10px 16px 0;
+    font-weight: 600;
+}
+
+.result[data-status="passed"] .result-status { color: var(--done); }
+.result[data-status="failed"] .result-status { color: var(--hard); }
+.result[data-status="unsupported"] .result-status { color: var(--medium); }
+
+.result pre {
+    flex: 1;
+    min-height: 0;
+    margin: 0;
+    padding: 8px 16px 14px;
+    overflow: auto;
+    color: var(--text-soft);
+    font: 13px/1.6 var(--font-code);
+}
+
+.code-actions .run-btn,
+.code-actions .run-btn:hover {
+    height: 32px;
+    padding-inline: 14px;
+    border-radius: 6px;
+    background: var(--done);
+    color: #10240f;
+    font-weight: 600;
+}
+
+@media (max-width: 860px) {
+    .editor {
+        flex: none;
+        height: 420px;
+    }
+
+    .result pre {
+        max-height: 320px;
+    }
+}

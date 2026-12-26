@@ -18,10 +18,10 @@ Closes #
   # Topic: <tags>   OR   # Note: <approach note>
   ```
 - [ ] If I added a test file, it is in `tests/<language>/test_practice<n>.<ext>`.
-**For an improvement to an existing solution**
+**For your own solution to an existing problem**
 
-- [ ] My file is `solutions/<language>/improvements/practice<n>/<my-github-username>.<ext>`.
-- [ ] It starts with a `Note:` that says what is better, and keeps the same function or class names.
+- [ ] My file is `solutions/<language>/community/practice<n>/<my-github-username>.<ext>`.
+- [ ] I wrote it myself, it starts with a `Note:` explaining my approach, and it keeps the same function or class names.
 
 **For everything**
 

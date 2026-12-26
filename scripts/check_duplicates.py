@@ -74,10 +74,10 @@ def main() -> int:
     for group in groups:
         print("  " + "  and  ".join(group))
     print(
-        "\nIf yours is a better or different approach, submit it as an improvement instead:\n"
-        "  solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>\n"
+        "\nTo share your own solution to it, add it as a community solution instead:\n"
+        "  solutions/<language>/community/practice<n>/<your-github-username>.<ext>\n"
         "where practice<n> is the existing solution. No new test file is needed.\n"
-        "See CONTRIBUTING.md, 'Improving an existing solution'."
+        "See CONTRIBUTING.md, 'Add your own solution to an existing problem'."
     )
     return 1
 

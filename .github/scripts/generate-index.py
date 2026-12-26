@@ -15,10 +15,10 @@ if str(REPO_ROOT) not in sys.path:
 
 from scripts.difficulty import normalize_difficulty  # noqa: E402
 from scripts.solution_files import (  # noqa: E402
-    IMPROVEMENTS_DIR,
+    COMMUNITY_DIR,
     compute_problem_key,
     is_valid_http_url,
-    parse_improvement_path,
+    parse_community_path,
     relative_posix,
 )
 
@@ -238,29 +238,32 @@ def find_test_file(tests_dir: Path, language: str, filepath: Path) -> Path | Non
     return None
 
 
-def collect_improvements(language_dir: Path, filepath: Path, repo_root: Path, code_map: dict[str, str]) -> list[dict]:
-    """List contributor versions stored in improvements/practice<n>/ for one solution."""
-    folder = language_dir / IMPROVEMENTS_DIR / filepath.stem
+def collect_community(language_dir: Path, filepath: Path, repo_root: Path) -> list[dict]:
+    """List contributor solutions stored in community/practice<n>/ for one problem.
+
+    Their code stays out of code.json, which every visitor of a problem page downloads. The page
+    fetches it from GitHub when someone opens it.
+    """
+    folder = language_dir / COMMUNITY_DIR / filepath.stem
     if not folder.is_dir():
         return []
 
-    improvements: list[dict] = []
+    community: list[dict] = []
     for path in sorted(folder.iterdir(), key=lambda p: p.name.lower()):
         rel_path = relative_posix(path, repo_root)
-        parsed = parse_improvement_path(rel_path)
+        parsed = parse_community_path(rel_path)
         if not path.is_file() or parsed is None or path.suffix != filepath.suffix:
             continue
         content = path.read_text(encoding="utf-8-sig", errors="replace").rstrip("\r\n")
         note = extract_header_info(content)[3]
-        improvements.append({
+        community.append({
             "author": parsed.author,
             "filename": path.name,
             "note": note,
             "lines": len(content.splitlines()),
             "path": rel_path,
         })
-        code_map[rel_path] = content
-    return improvements
+    return community
 
 
 def generate_index() -> None:
@@ -319,7 +322,7 @@ def generate_index() -> None:
                 "hasTest": has_test,
                 "testPath": test_path,
                 "path": rel_path,
-                "improvements": collect_improvements(language_dir, filepath, repo_root, code_map),
+                "community": collect_community(language_dir, filepath, repo_root),
             })
             code_map[rel_path] = normalized_content
 

@@ -16,9 +16,10 @@ if str(REPO_ROOT) not in sys.path:
 from scripts.difficulty import normalize_difficulty  # noqa: E402
 from scripts.solution_files import (  # noqa: E402
     PLACEHOLDER_AUTHOR,
+    RETIRED_DIR,
     SOLUTION_FILENAME,
-    is_in_improvements_dir,
-    parse_improvement_path,
+    is_in_community_dir,
+    parse_community_path,
     relative_posix,
 )
 
@@ -119,25 +120,57 @@ def read_top_lines(path: Path) -> list[str]:
         return [fh.readline().rstrip("\r\n") for _ in range(30)]
 
 
-def validate_improvement(path: Path, rel_path: str) -> list[str]:
-    """An improvement inherits Problem, Source, and Difficulty, so it only needs a Note."""
-    parsed = parse_improvement_path(rel_path)
+# Keep in step with the language sets in docs/js/highlighter.js.
+LINE_COMMENTS = {
+    "#": "python ruby elixir r perl bash sh powershell nim julia crystal coffeescript gdscript",
+    "--": "haskell lua sql elm ada",
+    "%": "erlang prolog matlab",
+    ";": "clojure lisp scheme racket assembly",
+}
+COMMENT_BY_LANGUAGE = {name: prefix for prefix, names in LINE_COMMENTS.items() for name in names.split()}
+
+
+def code_only(path: Path) -> str:
+    """The file without comment lines and whitespace, to spot copies."""
+    language = relative_posix(path, REPO_ROOT).split("/")[1].lower()
+    known = COMMENT_BY_LANGUAGE.get(language)
+    prefixes = (known,) if known else ("//", "/*", "* ", "*/", "(*", "*)", "<?php")
+    lines = path.read_text(encoding="utf-8-sig", errors="replace").splitlines()
+    return "".join("".join(line.split()) for line in lines if not line.strip().startswith(prefixes))
+
+
+def find_copy_of(path: Path, solution_path: Path) -> Path | None:
+    """Return the main or community solution this file only repeats, if any."""
+    code = code_only(path)
+    for other in [solution_path, *sorted(path.parent.glob(f"*{path.suffix}"))]:
+        if other != path and other.is_file() and code_only(other) == code:
+            return other
+    return None
+
+
+def validate_community(path: Path, rel_path: str) -> list[str]:
+    """A community solution inherits Problem, Source, and Difficulty, so it only needs a Note."""
+    parsed = parse_community_path(rel_path)
     if parsed is None:
         return [
-            "improvements must be saved as "
-            "solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>"
+            "your solution must be saved as "
+            "solutions/<language>/community/practice<n>/<your-github-username>.<ext>"
         ]
 
     errors: list[str] = []
     if parsed.author.lower() == PLACEHOLDER_AUTHOR:
         errors.append("rename the file to your own GitHub username")
     if not (REPO_ROOT / parsed.solution_path).is_file():
-        errors.append(f"there is no '{parsed.solution_path}' to improve; check the number and extension")
+        errors.append(f"there is no '{parsed.solution_path}' to add to; check the number and extension")
+    elif not code_only(path):
+        errors.append("the file has no code yet; write your solution under the comments")
+    elif copied := find_copy_of(path, REPO_ROOT / parsed.solution_path):
+        errors.append(f"this is the same code as '{relative_posix(copied, REPO_ROOT)}'; write your own solution")
 
     pattern = re.compile(HEADER_PATTERN.format(field="Note"), re.IGNORECASE)
     notes = [m.group(1).strip() for line in read_top_lines(path) if (m := pattern.match(line))]
     if not any(note and not note.startswith("<") for note in notes):
-        errors.append("add a 'Note:' header that says what is better about this version")
+        errors.append("add a 'Note:' header that explains how your solution works")
     return errors
 
 
@@ -147,8 +180,13 @@ def validate_file(path: Path) -> list[str]:
         return []
 
     rel_path = relative_posix(path, REPO_ROOT)
-    if is_in_improvements_dir(rel_path):
-        return validate_improvement(path, rel_path)
+    if is_in_community_dir(rel_path):
+        return validate_community(path, rel_path)
+    if rel_path.split("/")[2:3] == [RETIRED_DIR]:
+        return [
+            "the improvements/ folder is now community/; move your file to "
+            "solutions/<language>/community/practice<n>/<your-github-username>.<ext>"
+        ]
 
     errors: list[str] = []
 

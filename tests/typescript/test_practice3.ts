@@ -1,14 +1,15 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
-import path from "node:path";
+import { maxProfit } from "../../solutions/typescript/practice3.ts";
 
-const solutionPath = path.join(import.meta.dirname, "..", "..", "solutions", "typescript", "practice3.ts");
-const output = execFileSync(process.execPath, ["--experimental-strip-types", solutionPath], {
-  encoding: "utf8",
-});
-assert.ok(
-  output.includes("All 3 Best Time to Buy and Sell Stock TypeScript test cases passed!"),
-  `Unexpected output: ${output}`
-);
+const cases: Array<[number[], number]> = [
+  [[7, 1, 5, 3, 6, 4], 5],
+  [[7, 6, 4, 3, 1], 0],
+  [[2, 4, 1], 2],
+  [[5], 0],
+];
+
+for (const [prices, expected] of cases) {
+  assert.equal(maxProfit(prices), expected, `maxProfit([${prices}])`);
+}
+
 console.log("practice3 TypeScript Best Time to Buy and Sell Stock: passed");
-

@@ -65,18 +65,25 @@ const TYPES = new Set([
 
 const HASH_LANGUAGES = new Set([
     "python", "ruby", "elixir", "r", "perl", "bash", "sh", "powershell",
-    "nim", "julia", "crystal", "coffeescript"
+    "nim", "julia", "crystal", "coffeescript", "gdscript"
 ]);
 const DASH_LANGUAGES = new Set(["haskell", "lua", "sql", "elm", "ada"]);
 const PERCENT_LANGUAGES = new Set(["erlang", "prolog", "matlab"]);
-const SEMI_LANGUAGES = new Set(["clojure", "lisp", "scheme", "racket"]);
+const SEMI_LANGUAGES = new Set(["clojure", "lisp", "scheme", "racket", "assembly"]);
 
-function inferCommentPrefixFromCode(code, language) {
-    if (language === "php") return "php";
+/** The line comment of a known language, or "" when it is not listed here. */
+export function knownCommentPrefix(language) {
     if (HASH_LANGUAGES.has(language)) return "#";
     if (DASH_LANGUAGES.has(language)) return "--";
     if (PERCENT_LANGUAGES.has(language)) return "%";
     if (SEMI_LANGUAGES.has(language)) return ";";
+    return "";
+}
+
+function inferCommentPrefixFromCode(code, language) {
+    if (language === "php") return "php";
+    const known = knownCommentPrefix(language);
+    if (known) return known;
     if (KEYWORDS_BY_FAMILY.clike && ["c", "cpp", "java", "javascript", "typescript", "go", "rust", "kotlin", "swift", "csharp", "dart", "scala", "zig"].includes(language)) {
         return "//";
     }

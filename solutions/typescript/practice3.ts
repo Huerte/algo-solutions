@@ -3,7 +3,7 @@
 // Difficulty: Easy
 // Note: Track the minimum price seen so far and update maximum profit in a single pass
 
-function maxProfit(prices: number[]): number {
+export function maxProfit(prices: number[]): number {
   if (prices.length === 0) {
     return 0;
   }

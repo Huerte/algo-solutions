@@ -19,7 +19,7 @@ const SORTS = [
 const STATUSES = [["", "All"], ["todo", "To do"], ["solved", "Solved"]];
 const FLAGS = [
     ["multi", "Solved in 2+ languages"],
-    ["improved", "Has improvements"],
+    ["community", "Has community solutions"],
     ["tested", "Has a test"],
     ["sourced", "Links to the problem"],
 ];

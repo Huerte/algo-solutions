@@ -1,11 +1,21 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
-import path from "node:path";
+import { isValid } from "../../solutions/typescript/practice1.ts";
 
-const solutionPath = path.join(import.meta.dirname, "..", "..", "solutions", "typescript", "practice1.ts");
-const output = execFileSync(process.execPath, ["--experimental-strip-types", solutionPath], {
-  encoding: "utf8",
-});
-assert.ok(output.includes("All 9 test cases passed!"), `Unexpected output: ${output}`);
+const cases: Array<[string, boolean]> = [
+  ["()", true],
+  ["()[]{}", true],
+  ["(]", false],
+  ["([])", true],
+  ["([)]", false],
+  ["{[]}", true],
+  ["", true],
+  ["(", false],
+  ["]", false],
+  ["(((((((((())))))))))", true],
+];
+
+for (const [value, expected] of cases) {
+  assert.equal(isValid(value), expected, `isValid(${JSON.stringify(value)})`);
+}
+
 console.log("practice1 TypeScript Valid Parentheses: passed");
-

@@ -18,8 +18,8 @@ if str(REPO_ROOT) not in sys.path:
 
 from scripts.solution_files import (  # noqa: E402
     SOLUTION_FILENAME,
-    is_in_improvements_dir,
-    parse_improvement_path,
+    is_in_community_dir,
+    parse_community_path,
     relative_posix,
 )
 
@@ -388,18 +388,18 @@ def _indent(text: str, spaces: int) -> str:
     return "\n".join(pad + line for line in text.splitlines())
 
 
-def validate_improvement(path: Path) -> list[str]:
-    """Run the main solution's test against an improvement, inside a temporary copy of the layout.
+def validate_community(path: Path) -> list[str]:
+    """Run the main solution's test against a community solution, inside a temporary copy of the layout.
 
-    Tests find their solution by relative path or module name, so placing the improvement at the
+    Tests find their solution by relative path or module name, so placing the community solution at the
     main solution's path is enough to reuse the test unchanged.
     """
     rel_path = relative_posix(path, REPO_ROOT)
-    parsed = parse_improvement_path(rel_path)
+    parsed = parse_community_path(rel_path)
     if parsed is None:
-        return ["not a valid improvement path; expected improvements/practice<n>/<your-github-username>.<ext>"]
+        return ["not a valid path; expected community/practice<n>/<your-github-username>.<ext>"]
     if not (REPO_ROOT / parsed.solution_path).is_file():
-        return [f"there is no '{parsed.solution_path}' to improve"]
+        return [f"there is no '{parsed.solution_path}' to add to"]
     test_file = REPO_ROOT / parsed.test_path
     if not test_file.is_file():
         return [f"'{parsed.solution_path}' has no test yet; add '{parsed.test_path}' so this version can be checked"]
@@ -430,8 +430,8 @@ def validate_improvement(path: Path) -> list[str]:
 def validate_solution(solution: Path) -> list[str]:
     errors: list[str] = []
 
-    if is_in_improvements_dir(relative_posix(solution, REPO_ROOT)):
-        return validate_improvement(solution)
+    if is_in_community_dir(relative_posix(solution, REPO_ROOT)):
+        return validate_community(solution)
 
     if not SOLUTION_FILENAME.fullmatch(solution.name):
         return errors
@@ -504,7 +504,7 @@ def main() -> int:
                 print(f"    - {err}")
         print(
             "\nFix guide:\n"
-            "  Improvements reuse the main solution's test, so they need no test file of their own.\n"
+            "  Community solutions reuse the main solution's test, so they need no test file of their own.\n"
             "  1. Add tests/<lang>/test_<filename> with at least one assertion.\n"
             "  2. Run it locally before pushing:\n"
             "       Python:     python -m pytest tests/python/test_practiceN.py\n"

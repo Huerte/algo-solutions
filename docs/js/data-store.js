@@ -16,11 +16,11 @@ function countBy(groups, getValues) {
         .sort((a, b) => b.count - a.count || a.value.localeCompare(b.value));
 }
 
-/** Every readable version of a problem: each language's main solution, then its improvements. */
+/** Every readable version of a problem: each language's main solution, then community ones. */
 function listVersions(solutions) {
     return solutions.flatMap((sol) => [
         { ...sol, author: "", mainPath: sol.path },
-        ...sol.improvements.map((item) => ({
+        ...sol.community.map((item) => ({
             ...sol,
             ...item,
             note: item.note || "",
@@ -48,7 +48,7 @@ export class SolutionStore {
             difficulty: DIFFICULTIES.includes(item.difficulty) ? item.difficulty : "Unspecified",
             difficultyLabel: item.difficultyLabel || "",
             note: item.note || "",
-            improvements: Array.isArray(item.improvements) ? item.improvements : [],
+            community: Array.isArray(item.community) ? item.community : [],
         }));
         this.problems = this.groupByProblem(solutions);
     }
@@ -57,11 +57,17 @@ export class SolutionStore {
     groupByProblem(solutions) {
         const groups = new Map();
         const keyByTitle = new Map();
+        const aliases = new Map();
 
         for (const sol of solutions) {
             const slug = slugify(sol.problem);
             let key = sol.problemKey || `title:${slug}`;
-            if (!groups.has(key) && keyByTitle.has(slug)) key = keyByTitle.get(slug);
+            key = aliases.get(key) || key;
+            if (!groups.has(key) && keyByTitle.has(slug)) {
+                // Later solutions with this source belong here too, even under another title.
+                aliases.set(key, keyByTitle.get(slug));
+                key = keyByTitle.get(slug);
+            }
             if (!groups.has(key)) groups.set(key, []);
             if (!keyByTitle.has(slug)) keyByTitle.set(slug, key);
             groups.get(key).push(sol);
@@ -84,7 +90,7 @@ export class SolutionStore {
                 solutions: members,
                 versions,
                 hasTest: members.some((s) => s.hasTest),
-                hasImprovements: versions.length > members.length,
+                hasCommunity: versions.length > members.length,
                 averageLines: members.reduce((sum, s) => sum + (s.lines || 0), 0) / members.length,
                 searchText: [
                     members.map((s) => `${s.problem} ${s.filename} ${s.language} ${s.note}`).join(" "),
@@ -146,7 +152,7 @@ export class SolutionStore {
                 && (!state.status || solved.has(p.id) === (state.status === "solved"))
                 && (!state.flags.includes("multi") || p.languages.length > 1)
                 && (!state.flags.includes("tested") || p.hasTest)
-                && (!state.flags.includes("improved") || p.hasImprovements)
+                && (!state.flags.includes("community") || p.hasCommunity)
                 && (!state.flags.includes("sourced") || p.source))
             .sort(this.comparator(state.sort));
     }

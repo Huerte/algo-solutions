@@ -103,8 +103,31 @@
     margin-top: 14px;
 }
 
+/* A long list scrolls inside itself, so the rest of the page stays in reach. */
+.versions {
+    position: relative;
+    max-height: 276px;
+    overflow-y: auto;
+}
+
+.version-name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.versions .count {
+    flex-shrink: 0;
+}
+
+.versions button:focus-visible {
+    outline-offset: -2px;
+}
+
 .versions button {
     display: flex;
+    gap: 12px;
     justify-content: space-between;
     width: 100%;
     padding: 8px 12px;
@@ -130,6 +153,37 @@
 .primary-btn:hover {
     background: #fff;
     text-decoration: none;
+}
+
+.more-ways {
+    margin-top: 16px;
+    color: var(--text-soft);
+    font-size: 14px;
+}
+
+.more-ways summary {
+    cursor: pointer;
+}
+
+.more-ways p {
+    margin-top: 8px;
+}
+
+.command {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: var(--canvas);
+}
+
+.command button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 6px;
 }
 
 .hint {
@@ -183,6 +237,8 @@ code {
 }
 
 .code-bar select {
+    min-width: 0;
+    max-width: 100%;
     height: 32px;
     padding-inline: 8px;
     border: 0;

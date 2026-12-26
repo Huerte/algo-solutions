@@ -65,7 +65,7 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 | Make my first contribution | [`good first issue`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
 | Help without writing code | [`no-code-needed`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Ano-code-needed) |
 | Add a solution in any language | [`any-language`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Aany-language) |
-| Make an existing solution better | [Submit an improvement](CONTRIBUTING.md#2-improving-an-existing-solution) |
+| Solve a problem that is already here, my way | [Add your own solution](CONTRIBUTING.md#2-add-your-own-solution-to-an-existing-problem) |
 | Improve docs or explanations | [`documentation`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) |
 | Spend only 5 minutes | [`5-minutes`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3A5-minutes) |
 | Be mentored through my first PR | [`first-timers-only`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only) |
@@ -80,9 +80,9 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 - Add a header comment with the problem name, link, and a one-line note
 - Messy but working code is welcome, and I'll help polish it in review
 
-### Improving a solution
+### Add your own solution to an existing problem
 
-Know a better way to solve something that is already here? Add your version as `solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>`. It is your own file, so it never conflicts with anyone else's work, and the existing test checks it. The **Submit an improvement** button on each problem's page sets this up for you. See [CONTRIBUTING.md](CONTRIBUTING.md#2-improving-an-existing-solution).
+Every problem here is open for your own solution. It doesn't have to beat the one already there. Pick a problem on the [website](https://huerte.github.io/algo-solutions/), then write it, test it, and submit it without installing anything. Python, JavaScript, and TypeScript run right on the site, and every other language runs in [GitHub Codespaces](https://codespaces.new/Huerte/algo-solutions?quickstart=1). It is saved as `solutions/<language>/community/practice<n>/<your-github-username>.<ext>`, so it never conflicts with anyone else's work. Read the [rules](CONTRIBUTING.md#2-add-your-own-solution-to-an-existing-problem).
 
 ### Adding a language
 
@@ -99,7 +99,7 @@ algo-solutions/
 │   │   ├── practice1.py
 │   │   ├── practice2.py
 │   │   ├── ...
-│   │   └── improvements/       # better versions, one file per contributor
+│   │   └── community/          # your own solutions, one file per contributor
 │   │       └── practice2/
 │   │           └── <github-username>.py
 │   └── <your language>/        # any language is welcome

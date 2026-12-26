@@ -10,6 +10,9 @@ export function readStateFromUrl() {
     const flags = parseList(params.get("has"));
     // Links shared before the redesign used multi=1.
     if (params.get("multi") === "1" && !flags.includes("multi")) flags.push("multi");
+    // Links shared while these were called improvements used has=improved.
+    const old = flags.indexOf("improved");
+    if (old !== -1) flags[old] = "community";
     const status = params.get("status");
 
     return {

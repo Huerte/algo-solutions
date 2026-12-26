@@ -3,7 +3,7 @@
 // Difficulty: Easy
 // Note: Use a Map to store seen values and find complements in one pass
 
-function twoSum(nums: number[], target: number): number[] {
+export function twoSum(nums: number[], target: number): number[] {
   const seen = new Map<number, number>();
 
   for (let i = 0; i < nums.length; i++) {

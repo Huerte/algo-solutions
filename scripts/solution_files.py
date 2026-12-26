@@ -10,10 +10,12 @@ from urllib.parse import urlparse
 
 SOLUTION_FILENAME = re.compile(r"^practice\d+\.[A-Za-z0-9]+$")
 
-IMPROVEMENTS_DIR = "improvements"
-# solutions/<language>/improvements/practice<n>/<github-username>.<ext>
-IMPROVEMENT_PATH = re.compile(
-    r"^solutions/(?P<language>[^/]+)/improvements/(?P<stem>practice\d+)/"
+COMMUNITY_DIR = "community"
+# The old name of the folder, kept only to give a clear error.
+RETIRED_DIR = "improvements"
+# solutions/<language>/community/practice<n>/<github-username>.<ext>
+COMMUNITY_PATH = re.compile(
+    r"^solutions/(?P<language>[^/]+)/community/(?P<stem>practice\d+)/"
     r"(?P<author>[A-Za-z0-9](?:[A-Za-z0-9-]{0,38}))\.(?P<ext>[A-Za-z0-9]+)$"
 )
 # Name used by the website's prefilled "new file" link; must be replaced by the contributor.
@@ -23,8 +25,8 @@ GENERIC_PATHS = {"", "/", "/problems", "/kata", "/challenges", "/mission"}
 
 
 @dataclass(frozen=True)
-class Improvement:
-    """An alternative version of an existing solution, stored in its author's own file."""
+class CommunitySolution:
+    """A contributor's own solution to a problem that is already here, stored in their own file."""
 
     language: str
     stem: str
@@ -40,14 +42,14 @@ class Improvement:
         return f"tests/{self.language}/test_{self.stem}.{self.ext}"
 
 
-def is_in_improvements_dir(rel_path: str) -> bool:
+def is_in_community_dir(rel_path: str) -> bool:
     parts = rel_path.split("/")
-    return len(parts) > 3 and parts[0] == "solutions" and parts[2] == IMPROVEMENTS_DIR
+    return len(parts) > 3 and parts[0] == "solutions" and parts[2] == COMMUNITY_DIR
 
 
-def parse_improvement_path(rel_path: str) -> Improvement | None:
-    match = IMPROVEMENT_PATH.match(rel_path)
-    return Improvement(**match.groupdict()) if match else None
+def parse_community_path(rel_path: str) -> CommunitySolution | None:
+    match = COMMUNITY_PATH.match(rel_path)
+    return CommunitySolution(**match.groupdict()) if match else None
 
 
 def is_valid_http_url(value: str) -> bool:

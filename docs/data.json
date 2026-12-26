@@ -17,7 +17,7 @@
     "hasTest": true,
     "testPath": "tests/c/test_practice1.c",
     "path": "solutions/c/practice1.c",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -39,7 +39,7 @@
     "hasTest": true,
     "testPath": "tests/c/test_practice2.c",
     "path": "solutions/c/practice2.c",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -61,7 +61,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice1.cpp",
     "path": "solutions/cpp/practice1.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice10",
@@ -82,7 +82,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice10.cpp",
     "path": "solutions/cpp/practice10.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice11",
@@ -102,7 +102,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice11.cpp",
     "path": "solutions/cpp/practice11.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice12",
@@ -123,7 +123,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice12.cpp",
     "path": "solutions/cpp/practice12.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice13",
@@ -143,7 +143,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice13.cpp",
     "path": "solutions/cpp/practice13.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -164,7 +164,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice2.cpp",
     "path": "solutions/cpp/practice2.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice3",
@@ -185,7 +185,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice3.cpp",
     "path": "solutions/cpp/practice3.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice4",
@@ -206,7 +206,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice4.cpp",
     "path": "solutions/cpp/practice4.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice5",
@@ -227,7 +227,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice5.cpp",
     "path": "solutions/cpp/practice5.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice6",
@@ -248,7 +248,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice6.cpp",
     "path": "solutions/cpp/practice6.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice9",
@@ -268,7 +268,7 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice9.cpp",
     "path": "solutions/cpp/practice9.cpp",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -288,7 +288,7 @@
     "hasTest": true,
     "testPath": "tests/go/test_practice1.go",
     "path": "solutions/go/practice1.go",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -309,7 +309,7 @@
     "hasTest": true,
     "testPath": "tests/haskell/test_practice1.hs",
     "path": "solutions/haskell/practice1.hs",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -329,7 +329,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice1.java",
     "path": "solutions/java/practice1.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice10",
@@ -350,7 +350,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice10.java",
     "path": "solutions/java/practice10.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -372,7 +372,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice2.java",
     "path": "solutions/java/practice2.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice3",
@@ -392,7 +392,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice3.java",
     "path": "solutions/java/practice3.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice4",
@@ -413,7 +413,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice4.java",
     "path": "solutions/java/practice4.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice5",
@@ -434,7 +434,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice5.java",
     "path": "solutions/java/practice5.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice6",
@@ -455,7 +455,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice6.java",
     "path": "solutions/java/practice6.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice7",
@@ -475,7 +475,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice7.java",
     "path": "solutions/java/practice7.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice8",
@@ -496,7 +496,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice8.java",
     "path": "solutions/java/practice8.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice9",
@@ -517,7 +517,7 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice9.java",
     "path": "solutions/java/practice9.java",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -537,7 +537,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice1.js",
     "path": "solutions/javascript/practice1.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice10",
@@ -558,7 +558,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice10.js",
     "path": "solutions/javascript/practice10.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice11",
@@ -579,7 +579,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice11.js",
     "path": "solutions/javascript/practice11.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice12",
@@ -600,7 +600,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice12.js",
     "path": "solutions/javascript/practice12.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice13",
@@ -621,7 +621,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice13.js",
     "path": "solutions/javascript/practice13.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice14",
@@ -642,7 +642,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice14.js",
     "path": "solutions/javascript/practice14.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -662,7 +662,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice2.js",
     "path": "solutions/javascript/practice2.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice3",
@@ -683,7 +683,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice3.js",
     "path": "solutions/javascript/practice3.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice4",
@@ -704,7 +704,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice4.js",
     "path": "solutions/javascript/practice4.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice6",
@@ -725,7 +725,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice6.js",
     "path": "solutions/javascript/practice6.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice7",
@@ -746,7 +746,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice7.js",
     "path": "solutions/javascript/practice7.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice8",
@@ -767,7 +767,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice8.js",
     "path": "solutions/javascript/practice8.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice9",
@@ -788,7 +788,7 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice9.js",
     "path": "solutions/javascript/practice9.js",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -808,7 +808,7 @@
     "hasTest": true,
     "testPath": "tests/php/test_practice1.php",
     "path": "solutions/php/practice1.php",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -829,7 +829,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice1.py",
     "path": "solutions/python/practice1.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice10",
@@ -850,7 +850,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice10.py",
     "path": "solutions/python/practice10.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice100",
@@ -870,7 +870,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice100.py",
     "path": "solutions/python/practice100.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice102",
@@ -890,7 +890,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice102.py",
     "path": "solutions/python/practice102.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice103",
@@ -911,7 +911,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice103.py",
     "path": "solutions/python/practice103.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice105",
@@ -932,7 +932,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice105.py",
     "path": "solutions/python/practice105.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice107",
@@ -952,13 +952,13 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice107.py",
     "path": "solutions/python/practice107.py",
-    "improvements": [
+    "community": [
       {
         "author": "upeka200163",
         "filename": "upeka200163.py",
         "note": "Replaces the O(n^3) brute-force nested swap loops (copy + join on every pair) with a single O(n) pass. Checks equal length, duplicate characters when a == b, or exactly two mismatched positions that match when swapped. Time Complexity: O(n) (down from O(n^3)) Space Complexity: O(min(n, charset)) for the duplicate check, O(1) when a != b.",
         "lines": 25,
-        "path": "solutions/python/improvements/practice107/upeka200163.py"
+        "path": "solutions/python/community/practice107/upeka200163.py"
       }
     ]
   },
@@ -982,7 +982,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice109.py",
     "path": "solutions/python/practice109.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice11",
@@ -1003,7 +1003,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice11.py",
     "path": "solutions/python/practice11.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice110",
@@ -1024,7 +1024,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice110.py",
     "path": "solutions/python/practice110.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice111",
@@ -1044,7 +1044,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice111.py",
     "path": "solutions/python/practice111.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice114",
@@ -1064,7 +1064,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice114.py",
     "path": "solutions/python/practice114.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice115",
@@ -1084,7 +1084,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice115.py",
     "path": "solutions/python/practice115.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice118",
@@ -1104,7 +1104,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice118.py",
     "path": "solutions/python/practice118.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice119",
@@ -1125,7 +1125,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice119.py",
     "path": "solutions/python/practice119.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice12",
@@ -1145,7 +1145,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice12.py",
     "path": "solutions/python/practice12.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice120",
@@ -1166,7 +1166,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice120.py",
     "path": "solutions/python/practice120.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice122",
@@ -1187,7 +1187,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice122.py",
     "path": "solutions/python/practice122.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice123",
@@ -1208,7 +1208,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice123.py",
     "path": "solutions/python/practice123.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice124",
@@ -1229,7 +1229,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice124.py",
     "path": "solutions/python/practice124.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice129",
@@ -1250,7 +1250,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice129.py",
     "path": "solutions/python/practice129.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice13",
@@ -1270,7 +1270,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice13.py",
     "path": "solutions/python/practice13.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice130",
@@ -1290,7 +1290,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice130.py",
     "path": "solutions/python/practice130.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice132",
@@ -1311,7 +1311,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice132.py",
     "path": "solutions/python/practice132.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice133",
@@ -1332,7 +1332,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice133.py",
     "path": "solutions/python/practice133.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice134",
@@ -1353,7 +1353,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice134.py",
     "path": "solutions/python/practice134.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice135",
@@ -1374,7 +1374,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice135.py",
     "path": "solutions/python/practice135.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice136",
@@ -1394,7 +1394,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice136.py",
     "path": "solutions/python/practice136.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice138",
@@ -1414,7 +1414,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice138.py",
     "path": "solutions/python/practice138.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice139",
@@ -1434,7 +1434,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice139.py",
     "path": "solutions/python/practice139.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice14",
@@ -1454,7 +1454,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice14.py",
     "path": "solutions/python/practice14.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice140",
@@ -1476,7 +1476,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice140.py",
     "path": "solutions/python/practice140.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice141",
@@ -1496,7 +1496,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice141.py",
     "path": "solutions/python/practice141.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice142",
@@ -1516,7 +1516,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice142.py",
     "path": "solutions/python/practice142.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice143",
@@ -1536,7 +1536,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice143.py",
     "path": "solutions/python/practice143.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice144",
@@ -1556,7 +1556,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice144.py",
     "path": "solutions/python/practice144.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice145",
@@ -1576,7 +1576,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice145.py",
     "path": "solutions/python/practice145.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice146",
@@ -1596,7 +1596,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice146.py",
     "path": "solutions/python/practice146.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice147",
@@ -1617,7 +1617,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice147.py",
     "path": "solutions/python/practice147.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice148",
@@ -1638,7 +1638,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice148.py",
     "path": "solutions/python/practice148.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice149",
@@ -1659,7 +1659,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice149.py",
     "path": "solutions/python/practice149.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice15",
@@ -1679,7 +1679,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice15.py",
     "path": "solutions/python/practice15.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice150",
@@ -1699,7 +1699,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice150.py",
     "path": "solutions/python/practice150.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice151",
@@ -1719,7 +1719,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice151.py",
     "path": "solutions/python/practice151.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice152",
@@ -1739,7 +1739,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice152.py",
     "path": "solutions/python/practice152.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice153",
@@ -1759,7 +1759,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice153.py",
     "path": "solutions/python/practice153.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice154",
@@ -1780,7 +1780,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice154.py",
     "path": "solutions/python/practice154.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice156",
@@ -1800,7 +1800,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice156.py",
     "path": "solutions/python/practice156.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice157",
@@ -1821,7 +1821,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice157.py",
     "path": "solutions/python/practice157.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice158",
@@ -1841,7 +1841,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice158.py",
     "path": "solutions/python/practice158.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice159",
@@ -1861,7 +1861,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice159.py",
     "path": "solutions/python/practice159.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice160",
@@ -1881,7 +1881,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice160.py",
     "path": "solutions/python/practice160.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice161",
@@ -1901,7 +1901,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice161.py",
     "path": "solutions/python/practice161.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice162",
@@ -1921,7 +1921,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice162.py",
     "path": "solutions/python/practice162.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice163",
@@ -1941,7 +1941,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice163.py",
     "path": "solutions/python/practice163.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice164",
@@ -1961,7 +1961,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice164.py",
     "path": "solutions/python/practice164.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice165",
@@ -1983,7 +1983,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice165.py",
     "path": "solutions/python/practice165.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice166",
@@ -2003,7 +2003,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice166.py",
     "path": "solutions/python/practice166.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice167",
@@ -2025,7 +2025,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice167.py",
     "path": "solutions/python/practice167.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice168",
@@ -2045,7 +2045,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice168.py",
     "path": "solutions/python/practice168.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice169",
@@ -2065,7 +2065,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice169.py",
     "path": "solutions/python/practice169.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice170",
@@ -2085,7 +2085,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice170.py",
     "path": "solutions/python/practice170.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice171",
@@ -2105,7 +2105,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice171.py",
     "path": "solutions/python/practice171.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice172",
@@ -2125,7 +2125,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice172.py",
     "path": "solutions/python/practice172.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice173",
@@ -2145,7 +2145,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice173.py",
     "path": "solutions/python/practice173.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice174",
@@ -2165,7 +2165,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice174.py",
     "path": "solutions/python/practice174.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice175",
@@ -2185,7 +2185,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice175.py",
     "path": "solutions/python/practice175.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice176",
@@ -2206,7 +2206,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice176.py",
     "path": "solutions/python/practice176.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice177",
@@ -2226,7 +2226,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice177.py",
     "path": "solutions/python/practice177.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice178",
@@ -2246,7 +2246,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice178.py",
     "path": "solutions/python/practice178.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice179",
@@ -2266,7 +2266,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice179.py",
     "path": "solutions/python/practice179.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice18",
@@ -2286,7 +2286,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice18.py",
     "path": "solutions/python/practice18.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice180",
@@ -2306,7 +2306,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice180.py",
     "path": "solutions/python/practice180.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice181",
@@ -2327,7 +2327,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice181.py",
     "path": "solutions/python/practice181.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice182",
@@ -2347,7 +2347,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice182.py",
     "path": "solutions/python/practice182.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice183",
@@ -2368,7 +2368,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice183.py",
     "path": "solutions/python/practice183.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice184",
@@ -2389,7 +2389,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice184.py",
     "path": "solutions/python/practice184.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice185",
@@ -2409,7 +2409,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice185.py",
     "path": "solutions/python/practice185.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice186",
@@ -2430,7 +2430,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice186.py",
     "path": "solutions/python/practice186.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice187",
@@ -2452,7 +2452,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice187.py",
     "path": "solutions/python/practice187.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice188",
@@ -2472,7 +2472,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice188.py",
     "path": "solutions/python/practice188.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice189",
@@ -2492,7 +2492,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice189.py",
     "path": "solutions/python/practice189.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice19",
@@ -2513,7 +2513,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice19.py",
     "path": "solutions/python/practice19.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice190",
@@ -2533,7 +2533,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice190.py",
     "path": "solutions/python/practice190.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice191",
@@ -2553,7 +2553,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice191.py",
     "path": "solutions/python/practice191.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice192",
@@ -2573,7 +2573,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice192.py",
     "path": "solutions/python/practice192.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice193",
@@ -2593,7 +2593,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice193.py",
     "path": "solutions/python/practice193.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice194",
@@ -2614,7 +2614,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice194.py",
     "path": "solutions/python/practice194.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice195",
@@ -2634,7 +2634,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice195.py",
     "path": "solutions/python/practice195.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice196",
@@ -2654,7 +2654,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice196.py",
     "path": "solutions/python/practice196.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice197",
@@ -2674,7 +2674,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice197.py",
     "path": "solutions/python/practice197.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice198",
@@ -2696,7 +2696,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice198.py",
     "path": "solutions/python/practice198.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice199",
@@ -2716,7 +2716,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice199.py",
     "path": "solutions/python/practice199.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -2737,7 +2737,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice2.py",
     "path": "solutions/python/practice2.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice20",
@@ -2757,7 +2757,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice20.py",
     "path": "solutions/python/practice20.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice200",
@@ -2778,7 +2778,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice200.py",
     "path": "solutions/python/practice200.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice201",
@@ -2798,7 +2798,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice201.py",
     "path": "solutions/python/practice201.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice203",
@@ -2818,7 +2818,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice203.py",
     "path": "solutions/python/practice203.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice204",
@@ -2839,7 +2839,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice204.py",
     "path": "solutions/python/practice204.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice205",
@@ -2859,7 +2859,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice205.py",
     "path": "solutions/python/practice205.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice206",
@@ -2879,7 +2879,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice206.py",
     "path": "solutions/python/practice206.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice207",
@@ -2899,7 +2899,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice207.py",
     "path": "solutions/python/practice207.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice208",
@@ -2919,7 +2919,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice208.py",
     "path": "solutions/python/practice208.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice209",
@@ -2939,7 +2939,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice209.py",
     "path": "solutions/python/practice209.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice21",
@@ -2959,7 +2959,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice21.py",
     "path": "solutions/python/practice21.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice210",
@@ -2979,7 +2979,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice210.py",
     "path": "solutions/python/practice210.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice211",
@@ -2999,7 +2999,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice211.py",
     "path": "solutions/python/practice211.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice212",
@@ -3021,7 +3021,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice212.py",
     "path": "solutions/python/practice212.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice213",
@@ -3041,7 +3041,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice213.py",
     "path": "solutions/python/practice213.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice214",
@@ -3061,7 +3061,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice214.py",
     "path": "solutions/python/practice214.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice215",
@@ -3081,7 +3081,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice215.py",
     "path": "solutions/python/practice215.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice216",
@@ -3101,7 +3101,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice216.py",
     "path": "solutions/python/practice216.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice217",
@@ -3121,7 +3121,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice217.py",
     "path": "solutions/python/practice217.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice218",
@@ -3141,7 +3141,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice218.py",
     "path": "solutions/python/practice218.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice219",
@@ -3163,7 +3163,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice219.py",
     "path": "solutions/python/practice219.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice220",
@@ -3183,7 +3183,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice220.py",
     "path": "solutions/python/practice220.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice221",
@@ -3203,7 +3203,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice221.py",
     "path": "solutions/python/practice221.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice222",
@@ -3223,7 +3223,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice222.py",
     "path": "solutions/python/practice222.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice223",
@@ -3243,7 +3243,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice223.py",
     "path": "solutions/python/practice223.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice224",
@@ -3263,7 +3263,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice224.py",
     "path": "solutions/python/practice224.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice225",
@@ -3283,7 +3283,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice225.py",
     "path": "solutions/python/practice225.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice226",
@@ -3303,7 +3303,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice226.py",
     "path": "solutions/python/practice226.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice227",
@@ -3323,7 +3323,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice227.py",
     "path": "solutions/python/practice227.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice228",
@@ -3343,7 +3343,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice228.py",
     "path": "solutions/python/practice228.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice229",
@@ -3364,7 +3364,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice229.py",
     "path": "solutions/python/practice229.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice23",
@@ -3384,7 +3384,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice23.py",
     "path": "solutions/python/practice23.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice230",
@@ -3404,7 +3404,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice230.py",
     "path": "solutions/python/practice230.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice231",
@@ -3425,7 +3425,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice231.py",
     "path": "solutions/python/practice231.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice232",
@@ -3445,7 +3445,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice232.py",
     "path": "solutions/python/practice232.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice233",
@@ -3465,7 +3465,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice233.py",
     "path": "solutions/python/practice233.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice234",
@@ -3485,7 +3485,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice234.py",
     "path": "solutions/python/practice234.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice235",
@@ -3505,7 +3505,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice235.py",
     "path": "solutions/python/practice235.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice236",
@@ -3526,7 +3526,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice236.py",
     "path": "solutions/python/practice236.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice237",
@@ -3546,7 +3546,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice237.py",
     "path": "solutions/python/practice237.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice238",
@@ -3566,7 +3566,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice238.py",
     "path": "solutions/python/practice238.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice239",
@@ -3587,7 +3587,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice239.py",
     "path": "solutions/python/practice239.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice24",
@@ -3607,7 +3607,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice24.py",
     "path": "solutions/python/practice24.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice240",
@@ -3628,7 +3628,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice240.py",
     "path": "solutions/python/practice240.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice241",
@@ -3648,7 +3648,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice241.py",
     "path": "solutions/python/practice241.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice242",
@@ -3668,7 +3668,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice242.py",
     "path": "solutions/python/practice242.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice243",
@@ -3688,7 +3688,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice243.py",
     "path": "solutions/python/practice243.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice244",
@@ -3709,7 +3709,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice244.py",
     "path": "solutions/python/practice244.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice245",
@@ -3729,7 +3729,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice245.py",
     "path": "solutions/python/practice245.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice246",
@@ -3749,7 +3749,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice246.py",
     "path": "solutions/python/practice246.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice247",
@@ -3770,7 +3770,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice247.py",
     "path": "solutions/python/practice247.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice249",
@@ -3790,7 +3790,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice249.py",
     "path": "solutions/python/practice249.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice25",
@@ -3811,7 +3811,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice25.py",
     "path": "solutions/python/practice25.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice250",
@@ -3834,7 +3834,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice250.py",
     "path": "solutions/python/practice250.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice251",
@@ -3854,7 +3854,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice251.py",
     "path": "solutions/python/practice251.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice254",
@@ -3874,7 +3874,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice254.py",
     "path": "solutions/python/practice254.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice256",
@@ -3895,7 +3895,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice256.py",
     "path": "solutions/python/practice256.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice257",
@@ -3915,7 +3915,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice257.py",
     "path": "solutions/python/practice257.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice258",
@@ -3935,7 +3935,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice258.py",
     "path": "solutions/python/practice258.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice259",
@@ -3955,7 +3955,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice259.py",
     "path": "solutions/python/practice259.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice26",
@@ -3975,7 +3975,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice26.py",
     "path": "solutions/python/practice26.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice260",
@@ -3996,7 +3996,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice260.py",
     "path": "solutions/python/practice260.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice261",
@@ -4017,7 +4017,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice261.py",
     "path": "solutions/python/practice261.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice262",
@@ -4038,13 +4038,13 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice262.py",
     "path": "solutions/python/practice262.py",
-    "improvements": [
+    "community": [
       {
         "author": "mohammedirshads730-MI",
         "filename": "mohammedirshads730-MI.py",
         "note": "Replaces the O(n * m) repeated list-membership scans with two O(1)-average hash sets, counting each matching element in nums1 and nums2 while preserving duplicates. Time Complexity: O(n + m) average (down from O(n * m)) Space Complexity: O(n + m) for set1 and set2 (up from O(1) auxiliary space)",
         "lines": 23,
-        "path": "solutions/python/improvements/practice262/mohammedirshads730-MI.py"
+        "path": "solutions/python/community/practice262/mohammedirshads730-MI.py"
       }
     ]
   },
@@ -4068,7 +4068,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice263.py",
     "path": "solutions/python/practice263.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice264",
@@ -4088,7 +4088,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice264.py",
     "path": "solutions/python/practice264.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice265",
@@ -4109,7 +4109,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice265.py",
     "path": "solutions/python/practice265.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice268",
@@ -4129,7 +4129,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice268.py",
     "path": "solutions/python/practice268.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice269",
@@ -4149,7 +4149,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice269.py",
     "path": "solutions/python/practice269.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice27",
@@ -4170,7 +4170,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice27.py",
     "path": "solutions/python/practice27.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice270",
@@ -4190,7 +4190,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice270.py",
     "path": "solutions/python/practice270.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice271",
@@ -4211,7 +4211,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice271.py",
     "path": "solutions/python/practice271.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice272",
@@ -4232,7 +4232,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice272.py",
     "path": "solutions/python/practice272.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice273",
@@ -4252,7 +4252,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice273.py",
     "path": "solutions/python/practice273.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice274",
@@ -4272,7 +4272,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice274.py",
     "path": "solutions/python/practice274.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice275",
@@ -4292,7 +4292,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice275.py",
     "path": "solutions/python/practice275.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice276",
@@ -4313,7 +4313,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice276.py",
     "path": "solutions/python/practice276.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice277",
@@ -4333,7 +4333,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice277.py",
     "path": "solutions/python/practice277.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice278",
@@ -4353,7 +4353,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice278.py",
     "path": "solutions/python/practice278.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice279",
@@ -4373,7 +4373,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice279.py",
     "path": "solutions/python/practice279.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice28",
@@ -4393,7 +4393,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice28.py",
     "path": "solutions/python/practice28.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice280",
@@ -4413,7 +4413,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice280.py",
     "path": "solutions/python/practice280.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice281",
@@ -4433,7 +4433,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice281.py",
     "path": "solutions/python/practice281.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice282",
@@ -4454,7 +4454,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice282.py",
     "path": "solutions/python/practice282.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice283",
@@ -4474,7 +4474,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice283.py",
     "path": "solutions/python/practice283.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice284",
@@ -4494,7 +4494,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice284.py",
     "path": "solutions/python/practice284.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice285",
@@ -4515,7 +4515,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice285.py",
     "path": "solutions/python/practice285.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice286",
@@ -4535,7 +4535,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice286.py",
     "path": "solutions/python/practice286.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice287",
@@ -4555,7 +4555,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice287.py",
     "path": "solutions/python/practice287.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice288",
@@ -4575,7 +4575,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice288.py",
     "path": "solutions/python/practice288.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice289",
@@ -4595,7 +4595,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice289.py",
     "path": "solutions/python/practice289.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice29",
@@ -4615,7 +4615,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice29.py",
     "path": "solutions/python/practice29.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice290",
@@ -4635,7 +4635,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice290.py",
     "path": "solutions/python/practice290.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice291",
@@ -4655,7 +4655,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice291.py",
     "path": "solutions/python/practice291.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice292",
@@ -4675,7 +4675,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice292.py",
     "path": "solutions/python/practice292.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice293",
@@ -4695,7 +4695,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice293.py",
     "path": "solutions/python/practice293.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice294",
@@ -4715,7 +4715,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice294.py",
     "path": "solutions/python/practice294.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice295",
@@ -4735,7 +4735,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice295.py",
     "path": "solutions/python/practice295.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice296",
@@ -4755,7 +4755,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice296.py",
     "path": "solutions/python/practice296.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice297",
@@ -4775,7 +4775,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice297.py",
     "path": "solutions/python/practice297.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice298",
@@ -4795,7 +4795,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice298.py",
     "path": "solutions/python/practice298.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice299",
@@ -4815,7 +4815,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice299.py",
     "path": "solutions/python/practice299.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice3",
@@ -4835,7 +4835,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice3.py",
     "path": "solutions/python/practice3.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice30",
@@ -4855,7 +4855,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice30.py",
     "path": "solutions/python/practice30.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice300",
@@ -4875,7 +4875,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice300.py",
     "path": "solutions/python/practice300.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice301",
@@ -4895,7 +4895,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice301.py",
     "path": "solutions/python/practice301.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice302",
@@ -4915,7 +4915,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice302.py",
     "path": "solutions/python/practice302.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice303",
@@ -4935,7 +4935,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice303.py",
     "path": "solutions/python/practice303.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice304",
@@ -4956,7 +4956,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice304.py",
     "path": "solutions/python/practice304.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice305",
@@ -4976,7 +4976,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice305.py",
     "path": "solutions/python/practice305.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice306",
@@ -4996,7 +4996,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice306.py",
     "path": "solutions/python/practice306.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice307",
@@ -5016,7 +5016,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice307.py",
     "path": "solutions/python/practice307.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice308",
@@ -5037,7 +5037,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice308.py",
     "path": "solutions/python/practice308.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice309",
@@ -5057,7 +5057,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice309.py",
     "path": "solutions/python/practice309.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice31",
@@ -5078,7 +5078,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice31.py",
     "path": "solutions/python/practice31.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice310",
@@ -5098,7 +5098,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice310.py",
     "path": "solutions/python/practice310.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice311",
@@ -5119,7 +5119,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice311.py",
     "path": "solutions/python/practice311.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice313",
@@ -5139,7 +5139,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice313.py",
     "path": "solutions/python/practice313.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice314",
@@ -5159,7 +5159,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice314.py",
     "path": "solutions/python/practice314.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice315",
@@ -5179,7 +5179,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice315.py",
     "path": "solutions/python/practice315.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice316",
@@ -5199,7 +5199,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice316.py",
     "path": "solutions/python/practice316.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice317",
@@ -5219,7 +5219,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice317.py",
     "path": "solutions/python/practice317.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice318",
@@ -5240,7 +5240,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice318.py",
     "path": "solutions/python/practice318.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice319",
@@ -5260,7 +5260,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice319.py",
     "path": "solutions/python/practice319.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice32",
@@ -5280,7 +5280,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice32.py",
     "path": "solutions/python/practice32.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice320",
@@ -5300,7 +5300,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice320.py",
     "path": "solutions/python/practice320.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice321",
@@ -5320,7 +5320,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice321.py",
     "path": "solutions/python/practice321.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice322",
@@ -5341,7 +5341,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice322.py",
     "path": "solutions/python/practice322.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice323",
@@ -5361,7 +5361,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice323.py",
     "path": "solutions/python/practice323.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice324",
@@ -5381,7 +5381,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice324.py",
     "path": "solutions/python/practice324.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice325",
@@ -5401,7 +5401,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice325.py",
     "path": "solutions/python/practice325.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice326",
@@ -5421,7 +5421,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice326.py",
     "path": "solutions/python/practice326.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice327",
@@ -5441,7 +5441,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice327.py",
     "path": "solutions/python/practice327.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice328",
@@ -5461,7 +5461,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice328.py",
     "path": "solutions/python/practice328.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice329",
@@ -5481,7 +5481,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice329.py",
     "path": "solutions/python/practice329.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice33",
@@ -5501,7 +5501,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice33.py",
     "path": "solutions/python/practice33.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice330",
@@ -5521,7 +5521,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice330.py",
     "path": "solutions/python/practice330.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice331",
@@ -5541,7 +5541,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice331.py",
     "path": "solutions/python/practice331.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice332",
@@ -5561,7 +5561,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice332.py",
     "path": "solutions/python/practice332.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice333",
@@ -5581,7 +5581,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice333.py",
     "path": "solutions/python/practice333.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice334",
@@ -5601,7 +5601,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice334.py",
     "path": "solutions/python/practice334.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice335",
@@ -5621,7 +5621,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice335.py",
     "path": "solutions/python/practice335.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice336",
@@ -5641,7 +5641,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice336.py",
     "path": "solutions/python/practice336.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice339",
@@ -5661,7 +5661,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice339.py",
     "path": "solutions/python/practice339.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice341",
@@ -5682,7 +5682,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice341.py",
     "path": "solutions/python/practice341.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice342",
@@ -5703,7 +5703,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice342.py",
     "path": "solutions/python/practice342.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice343",
@@ -5723,7 +5723,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice343.py",
     "path": "solutions/python/practice343.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice344",
@@ -5743,7 +5743,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice344.py",
     "path": "solutions/python/practice344.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice345",
@@ -5763,7 +5763,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice345.py",
     "path": "solutions/python/practice345.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice346",
@@ -5784,7 +5784,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice346.py",
     "path": "solutions/python/practice346.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice347",
@@ -5804,7 +5804,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice347.py",
     "path": "solutions/python/practice347.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice348",
@@ -5824,7 +5824,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice348.py",
     "path": "solutions/python/practice348.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice349",
@@ -5846,7 +5846,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice349.py",
     "path": "solutions/python/practice349.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice35",
@@ -5866,7 +5866,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice35.py",
     "path": "solutions/python/practice35.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice350",
@@ -5886,7 +5886,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice350.py",
     "path": "solutions/python/practice350.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice351",
@@ -5906,7 +5906,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice351.py",
     "path": "solutions/python/practice351.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice352",
@@ -5926,7 +5926,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice352.py",
     "path": "solutions/python/practice352.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice353",
@@ -5947,7 +5947,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice353.py",
     "path": "solutions/python/practice353.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice354",
@@ -5967,7 +5967,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice354.py",
     "path": "solutions/python/practice354.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice355",
@@ -5988,7 +5988,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice355.py",
     "path": "solutions/python/practice355.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice356",
@@ -6008,7 +6008,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice356.py",
     "path": "solutions/python/practice356.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice357",
@@ -6028,7 +6028,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice357.py",
     "path": "solutions/python/practice357.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice358",
@@ -6048,7 +6048,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice358.py",
     "path": "solutions/python/practice358.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice359",
@@ -6068,7 +6068,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice359.py",
     "path": "solutions/python/practice359.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice36",
@@ -6089,7 +6089,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice36.py",
     "path": "solutions/python/practice36.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice360",
@@ -6109,7 +6109,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice360.py",
     "path": "solutions/python/practice360.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice361",
@@ -6130,7 +6130,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice361.py",
     "path": "solutions/python/practice361.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice362",
@@ -6150,7 +6150,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice362.py",
     "path": "solutions/python/practice362.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice363",
@@ -6170,7 +6170,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice363.py",
     "path": "solutions/python/practice363.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice365",
@@ -6190,7 +6190,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice365.py",
     "path": "solutions/python/practice365.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice366",
@@ -6210,7 +6210,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice366.py",
     "path": "solutions/python/practice366.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice367",
@@ -6230,7 +6230,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice367.py",
     "path": "solutions/python/practice367.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice368",
@@ -6250,7 +6250,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice368.py",
     "path": "solutions/python/practice368.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice369",
@@ -6272,7 +6272,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice369.py",
     "path": "solutions/python/practice369.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice37",
@@ -6293,7 +6293,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice37.py",
     "path": "solutions/python/practice37.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice370",
@@ -6314,7 +6314,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice370.py",
     "path": "solutions/python/practice370.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice371",
@@ -6334,7 +6334,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice371.py",
     "path": "solutions/python/practice371.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice372",
@@ -6354,7 +6354,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice372.py",
     "path": "solutions/python/practice372.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice373",
@@ -6374,7 +6374,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice373.py",
     "path": "solutions/python/practice373.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice374",
@@ -6394,7 +6394,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice374.py",
     "path": "solutions/python/practice374.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice375",
@@ -6414,7 +6414,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice375.py",
     "path": "solutions/python/practice375.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice376",
@@ -6435,7 +6435,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice376.py",
     "path": "solutions/python/practice376.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice378",
@@ -6455,7 +6455,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice378.py",
     "path": "solutions/python/practice378.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice379",
@@ -6476,7 +6476,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice379.py",
     "path": "solutions/python/practice379.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice38",
@@ -6496,7 +6496,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice38.py",
     "path": "solutions/python/practice38.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice380",
@@ -6517,7 +6517,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice380.py",
     "path": "solutions/python/practice380.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice381",
@@ -6537,7 +6537,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice381.py",
     "path": "solutions/python/practice381.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice382",
@@ -6558,7 +6558,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice382.py",
     "path": "solutions/python/practice382.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice383",
@@ -6578,7 +6578,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice383.py",
     "path": "solutions/python/practice383.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice384",
@@ -6600,7 +6600,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice384.py",
     "path": "solutions/python/practice384.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice385",
@@ -6620,7 +6620,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice385.py",
     "path": "solutions/python/practice385.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice386",
@@ -6641,7 +6641,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice386.py",
     "path": "solutions/python/practice386.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice387",
@@ -6661,7 +6661,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice387.py",
     "path": "solutions/python/practice387.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice388",
@@ -6682,7 +6682,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice388.py",
     "path": "solutions/python/practice388.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice389",
@@ -6704,7 +6704,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice389.py",
     "path": "solutions/python/practice389.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice390",
@@ -6724,7 +6724,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice390.py",
     "path": "solutions/python/practice390.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice391",
@@ -6744,7 +6744,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice391.py",
     "path": "solutions/python/practice391.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice392",
@@ -6764,7 +6764,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice392.py",
     "path": "solutions/python/practice392.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice393",
@@ -6784,7 +6784,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice393.py",
     "path": "solutions/python/practice393.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice394",
@@ -6804,7 +6804,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice394.py",
     "path": "solutions/python/practice394.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice395",
@@ -6824,7 +6824,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice395.py",
     "path": "solutions/python/practice395.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice396",
@@ -6844,7 +6844,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice396.py",
     "path": "solutions/python/practice396.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice397",
@@ -6865,7 +6865,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice397.py",
     "path": "solutions/python/practice397.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice399",
@@ -6887,7 +6887,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice399.py",
     "path": "solutions/python/practice399.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice4",
@@ -6907,7 +6907,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice4.py",
     "path": "solutions/python/practice4.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice40",
@@ -6928,7 +6928,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice40.py",
     "path": "solutions/python/practice40.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice400",
@@ -6948,7 +6948,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice400.py",
     "path": "solutions/python/practice400.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice401",
@@ -6968,7 +6968,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice401.py",
     "path": "solutions/python/practice401.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice402",
@@ -6988,7 +6988,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice402.py",
     "path": "solutions/python/practice402.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice403",
@@ -7009,7 +7009,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice403.py",
     "path": "solutions/python/practice403.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice404",
@@ -7029,7 +7029,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice404.py",
     "path": "solutions/python/practice404.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice405",
@@ -7050,7 +7050,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice405.py",
     "path": "solutions/python/practice405.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice408",
@@ -7070,7 +7070,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice408.py",
     "path": "solutions/python/practice408.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice409",
@@ -7090,7 +7090,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice409.py",
     "path": "solutions/python/practice409.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice41",
@@ -7110,7 +7110,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice41.py",
     "path": "solutions/python/practice41.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice410",
@@ -7130,7 +7130,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice410.py",
     "path": "solutions/python/practice410.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice411",
@@ -7151,7 +7151,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice411.py",
     "path": "solutions/python/practice411.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice412",
@@ -7171,7 +7171,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice412.py",
     "path": "solutions/python/practice412.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice413",
@@ -7191,7 +7191,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice413.py",
     "path": "solutions/python/practice413.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice414",
@@ -7211,7 +7211,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice414.py",
     "path": "solutions/python/practice414.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice415",
@@ -7232,7 +7232,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice415.py",
     "path": "solutions/python/practice415.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice416",
@@ -7252,7 +7252,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice416.py",
     "path": "solutions/python/practice416.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice417",
@@ -7273,7 +7273,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice417.py",
     "path": "solutions/python/practice417.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice418",
@@ -7293,7 +7293,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice418.py",
     "path": "solutions/python/practice418.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice419",
@@ -7313,7 +7313,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice419.py",
     "path": "solutions/python/practice419.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice42",
@@ -7333,7 +7333,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice42.py",
     "path": "solutions/python/practice42.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice420",
@@ -7353,7 +7353,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice420.py",
     "path": "solutions/python/practice420.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice421",
@@ -7374,7 +7374,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice421.py",
     "path": "solutions/python/practice421.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice422",
@@ -7394,7 +7394,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice422.py",
     "path": "solutions/python/practice422.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice423",
@@ -7415,7 +7415,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice423.py",
     "path": "solutions/python/practice423.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice424",
@@ -7436,7 +7436,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice424.py",
     "path": "solutions/python/practice424.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice425",
@@ -7457,7 +7457,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice425.py",
     "path": "solutions/python/practice425.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice426",
@@ -7478,7 +7478,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice426.py",
     "path": "solutions/python/practice426.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice427",
@@ -7500,7 +7500,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice427.py",
     "path": "solutions/python/practice427.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice428",
@@ -7521,7 +7521,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice428.py",
     "path": "solutions/python/practice428.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice429",
@@ -7542,7 +7542,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice429.py",
     "path": "solutions/python/practice429.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice430",
@@ -7563,7 +7563,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice430.py",
     "path": "solutions/python/practice430.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice431",
@@ -7584,7 +7584,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice431.py",
     "path": "solutions/python/practice431.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice432",
@@ -7605,7 +7605,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice432.py",
     "path": "solutions/python/practice432.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice433",
@@ -7626,7 +7626,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice433.py",
     "path": "solutions/python/practice433.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice434",
@@ -7647,7 +7647,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice434.py",
     "path": "solutions/python/practice434.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice435",
@@ -7668,7 +7668,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice435.py",
     "path": "solutions/python/practice435.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice436",
@@ -7689,7 +7689,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice436.py",
     "path": "solutions/python/practice436.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice437",
@@ -7710,7 +7710,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice437.py",
     "path": "solutions/python/practice437.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice438",
@@ -7730,7 +7730,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice438.py",
     "path": "solutions/python/practice438.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice439",
@@ -7751,7 +7751,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice439.py",
     "path": "solutions/python/practice439.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice44",
@@ -7771,7 +7771,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice44.py",
     "path": "solutions/python/practice44.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice440",
@@ -7792,7 +7792,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice440.py",
     "path": "solutions/python/practice440.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice46",
@@ -7812,7 +7812,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice46.py",
     "path": "solutions/python/practice46.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice47",
@@ -7832,7 +7832,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice47.py",
     "path": "solutions/python/practice47.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice48",
@@ -7852,7 +7852,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice48.py",
     "path": "solutions/python/practice48.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice49",
@@ -7872,7 +7872,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice49.py",
     "path": "solutions/python/practice49.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice50",
@@ -7892,7 +7892,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice50.py",
     "path": "solutions/python/practice50.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice51",
@@ -7912,7 +7912,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice51.py",
     "path": "solutions/python/practice51.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice52",
@@ -7933,7 +7933,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice52.py",
     "path": "solutions/python/practice52.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice54",
@@ -7953,7 +7953,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice54.py",
     "path": "solutions/python/practice54.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice55",
@@ -7973,7 +7973,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice55.py",
     "path": "solutions/python/practice55.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice56",
@@ -7993,7 +7993,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice56.py",
     "path": "solutions/python/practice56.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice57",
@@ -8013,7 +8013,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice57.py",
     "path": "solutions/python/practice57.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice58",
@@ -8034,7 +8034,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice58.py",
     "path": "solutions/python/practice58.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice60",
@@ -8054,7 +8054,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice60.py",
     "path": "solutions/python/practice60.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice61",
@@ -8075,7 +8075,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice61.py",
     "path": "solutions/python/practice61.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice62",
@@ -8095,7 +8095,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice62.py",
     "path": "solutions/python/practice62.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice63",
@@ -8115,7 +8115,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice63.py",
     "path": "solutions/python/practice63.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice65",
@@ -8135,7 +8135,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice65.py",
     "path": "solutions/python/practice65.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice67",
@@ -8155,7 +8155,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice67.py",
     "path": "solutions/python/practice67.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice68",
@@ -8176,7 +8176,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice68.py",
     "path": "solutions/python/practice68.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice69",
@@ -8196,7 +8196,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice69.py",
     "path": "solutions/python/practice69.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice70",
@@ -8217,7 +8217,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice70.py",
     "path": "solutions/python/practice70.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice73",
@@ -8237,7 +8237,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice73.py",
     "path": "solutions/python/practice73.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice74",
@@ -8257,7 +8257,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice74.py",
     "path": "solutions/python/practice74.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice75",
@@ -8277,7 +8277,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice75.py",
     "path": "solutions/python/practice75.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice76",
@@ -8297,7 +8297,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice76.py",
     "path": "solutions/python/practice76.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice77",
@@ -8317,7 +8317,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice77.py",
     "path": "solutions/python/practice77.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice78",
@@ -8338,7 +8338,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice78.py",
     "path": "solutions/python/practice78.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice79",
@@ -8358,7 +8358,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice79.py",
     "path": "solutions/python/practice79.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice80",
@@ -8378,7 +8378,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice80.py",
     "path": "solutions/python/practice80.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice81",
@@ -8399,7 +8399,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice81.py",
     "path": "solutions/python/practice81.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice82",
@@ -8419,7 +8419,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice82.py",
     "path": "solutions/python/practice82.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice84",
@@ -8439,7 +8439,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice84.py",
     "path": "solutions/python/practice84.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice89",
@@ -8460,7 +8460,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice89.py",
     "path": "solutions/python/practice89.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice9",
@@ -8480,7 +8480,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice9.py",
     "path": "solutions/python/practice9.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice90",
@@ -8501,7 +8501,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice90.py",
     "path": "solutions/python/practice90.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice93",
@@ -8521,7 +8521,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice93.py",
     "path": "solutions/python/practice93.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice97",
@@ -8541,7 +8541,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice97.py",
     "path": "solutions/python/practice97.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice99",
@@ -8561,7 +8561,7 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice99.py",
     "path": "solutions/python/practice99.py",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice1",
@@ -8581,7 +8581,7 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice1.ts",
     "path": "solutions/typescript/practice1.ts",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice2",
@@ -8603,7 +8603,7 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice2.ts",
     "path": "solutions/typescript/practice2.ts",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice3",
@@ -8623,7 +8623,7 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice3.ts",
     "path": "solutions/typescript/practice3.ts",
-    "improvements": []
+    "community": []
   },
   {
     "name": "practice4",
@@ -8644,6 +8644,6 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice4.ts",
     "path": "solutions/typescript/practice4.ts",
-    "improvements": []
+    "community": []
   }
 ]

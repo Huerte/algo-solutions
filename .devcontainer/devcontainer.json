@@ -1,0 +1,16 @@
+{
+  "name": "algo-solutions",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
+    "ghcr.io/devcontainers/features/python:1": { "version": "3.11", "installTools": false },
+    "ghcr.io/devcontainers/features/java:1": { "version": "21" },
+    "ghcr.io/devcontainers/features/go:1": { "version": "1.22" }
+  },
+  "onCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends g++ ghc php-cli && pip install pytest",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [".devcontainer/START_HERE.md"]
+    }
+  }
+}

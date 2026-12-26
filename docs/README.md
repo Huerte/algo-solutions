@@ -4,15 +4,16 @@ A static site for browsing algorithm solutions and comparing them across languag
 
 ## Features
 
-- One entry per problem, with every language and improvement on the same page
+- One entry per problem, with every language and community solution on the same page
 - Search (`/` shortcut) and filters for topic, language, difficulty, platform, and status, all kept in the URL
 - Solved checkmarks, stored only in the visitor's browser
 - Side-by-side comparison of any two versions
-- A **Submit an improvement** button that opens a prefilled, conflict-free file on GitHub
+- A test page for Python, JavaScript, and TypeScript: write a solution, run the repository's own test in the browser, and submit it on GitHub
+- A GitHub Codespaces link with every language installed, for the rest
 
 ## How to Update the Solution Index
 
-The index (`docs/data.json`) and code bundle (`docs/code.json`) are generated from files under `solutions/` and `tests/`.
+The index (`docs/data.json`) and code bundle (`docs/code.json`) are generated from files under `solutions/` and `tests/`. Community solutions are listed in the index, but their code is loaded from GitHub only when someone opens one.
 
 ### Automatic Method
 
@@ -54,15 +55,21 @@ Add `Problem`, `Source`, and `Topics` or `Note` headers at the top of each solut
 docs/
 ├── index.html            Problem list
 ├── problem.html          One problem and its code
+├── try.html              Write, test, and submit a solution
 ├── css/
 │   ├── base.css          Colours, header, shared controls
 │   ├── index.css
-│   └── problem.css
+│   ├── problem.css
+│   └── try.css
 ├── js/
 │   ├── index-page.js     Problem list behaviour
 │   ├── problem-page.js   Problem page behaviour
 │   ├── data-store.js     Loads, groups, filters, and sorts problems
-│   ├── improve.js        Builds the "Submit an improvement" link
+│   ├── community.js      Starter code, submit checks, and GitHub links
+│   ├── try-page.js       Test page behaviour
+│   ├── test-worker.js    Runs a test away from the page, so it can be stopped
+│   ├── python-runner.js  Python tests, using Pyodide
+│   ├── js-runner.js      JavaScript and TypeScript tests, using Sucrase
 │   ├── progress.js       Solved checkmarks
 │   ├── url-state.js      Filters in the URL
 │   ├── popover.js
