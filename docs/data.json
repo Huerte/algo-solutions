@@ -5753,13 +5753,13 @@
     "problemKey": "title:count even letters",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "General"
     ],
     "note": "Counts letters with even frequency using Counter",
-    "lines": 13,
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice345.py",
     "path": "solutions/python/practice345.py",
@@ -6814,13 +6814,13 @@
     "problemKey": "title:cookies",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "General"
     ],
     "note": "Parses and retrieves cookie value by name",
-    "lines": 14,
+    "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice395.py",
     "path": "solutions/python/practice395.py",
