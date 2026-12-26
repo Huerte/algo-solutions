@@ -6924,7 +6924,7 @@
       "Math"
     ],
     "note": "Formats an array of 10 integers into phone number format (XXX) XXX-XXXX",
-    "lines": 27,
+    "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice40.py",
     "path": "solutions/python/practice40.py",
@@ -7767,7 +7767,7 @@
       "Strings"
     ],
     "note": "Hash map from letter to word, rejecting a word already claimed by another letter, then rebuild the string from the pattern and compare Complexity: O(n) time, O(n) space",
-    "lines": 29,
+    "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice44.py",
     "path": "solutions/python/practice44.py",
@@ -7908,7 +7908,7 @@
       "Arrays"
     ],
     "note": "Solves the Equal and Divisible Pairs problem Description: Given an array of integers and an integer k, return the number of pairs (i, j) where: - 0 <= i < j < arr.length - arr[i] == arr[j] - (i * j) is divisible by k",
-    "lines": 55,
+    "lines": 56,
     "hasTest": true,
     "testPath": "tests/python/test_practice51.py",
     "path": "solutions/python/practice51.py",
@@ -7929,7 +7929,7 @@
       "Math"
     ],
     "note": "Solves the Maximum Area of Longest Diagonal Rectangle problem Description: Given a list of rectangles with length and breadth, find the rectangle with the maximum area among those that have the longest diagonal. If multiple rectangles have the same longest diagonal, choose the one with the maximum area.",
-    "lines": 52,
+    "lines": 53,
     "hasTest": true,
     "testPath": "tests/python/test_practice52.py",
     "path": "solutions/python/practice52.py",
