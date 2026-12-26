@@ -17,6 +17,7 @@
 from collections.abc import Iterable
 
 def checkio(data: list[int]) -> Iterable[int]:
+    """Return elements that appear more than once in data, preserving order."""
     unique = set(data)
     result = []
     for item in unique:
