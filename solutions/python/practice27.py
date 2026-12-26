@@ -1,5 +1,6 @@
 # Problem: Binary Palindrome
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Checks if binary representation of string is a palindrome
 s = input()
 result = ''.join(format(ord(c), '07b') for c in s)
