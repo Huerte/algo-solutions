@@ -1552,7 +1552,7 @@
       "Arrays"
     ],
     "note": "Maximizes the sum of minimum values across n pairs by sorting the array.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice144.py",
     "path": "solutions/python/practice144.py",
@@ -1613,7 +1613,7 @@
       "Strings"
     ],
     "note": "Calculates the sum of absolute position differences of matching characters in two strings.",
-    "lines": 11,
+    "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice147.py",
     "path": "solutions/python/practice147.py",
