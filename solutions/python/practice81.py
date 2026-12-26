@@ -18,6 +18,7 @@
 
 class Solution1(object):
     def fib(self, n):
+        """Return the nth Fibonacci number."""
         if n <= 1:
             return n
             
