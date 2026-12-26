@@ -1,5 +1,6 @@
 # Problem: Sum of Even and Odd Numbers
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Separately sums even and odd values from a list.
 
 
