@@ -4389,7 +4389,7 @@
       "General"
     ],
     "note": "Solves the Reverse Integer problem Description: Given a 32-bit signed integer, reverse digits of an integer. If reversing x causes the value to go outside the signed 32-bit integer range [-2^31, 2^31 - 1], then return 0.",
-    "lines": 52,
+    "lines": 53,
     "hasTest": true,
     "testPath": "tests/python/test_practice28.py",
     "path": "solutions/python/practice28.py",
@@ -5276,7 +5276,7 @@
       "Greedy"
     ],
     "note": "Solves the Best Time to Buy and Sell Stock problem Description: You are given an array prices where prices[i] is the price of a given stock on the ith day. You want to maximize your profit by choosing a single day to buy one stock and choosing a different day in the future to sell that stock. Return the maximum profit you can achieve from this transaction. If you cannot achieve any profit, return 0.",
-    "lines": 38,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice32.py",
     "path": "solutions/python/practice32.py",
@@ -5497,7 +5497,7 @@
       "Math"
     ],
     "note": "Checks if an integer is palindromic across bases 2 to n-2",
-    "lines": 48,
+    "lines": 49,
     "hasTest": true,
     "testPath": "tests/python/test_practice33.py",
     "path": "solutions/python/practice33.py",
