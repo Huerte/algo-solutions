@@ -1,5 +1,6 @@
 # Problem: Rank Records
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Sorts records by descending score, then by name.
 
 
