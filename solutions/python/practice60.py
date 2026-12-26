@@ -32,6 +32,7 @@
 
 class Solution:
     def generate(self, num):
+        """Generate the first num rows of Pascal's triangle."""
         if num == 1:
             return [[1]]
 
