@@ -5,6 +5,7 @@
 
 class Solution(object):
     def largestLocal(self, grid):
+        """Return the matrix of maximum values from every 3x3 subgrid of grid."""
         n = len(grid)
         res = [[0] * (n - 2) for _ in range(n - 2)]
 
