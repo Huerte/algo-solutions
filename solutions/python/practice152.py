@@ -5,6 +5,7 @@
 
 class Solution(object):
     def decodeMessage(self, key, message):
+        """Decode message using the substitution cipher derived from key."""
         
         coord = {}
         alpha = 0
