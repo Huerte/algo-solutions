@@ -1,5 +1,7 @@
 # Problem: Character Frequency Counter
 # Source: Practice problem
+# Difficulty: Easy
+# Note: Counts case-insensitive non-space character frequencies using Counter.
 
 
 
