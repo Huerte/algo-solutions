@@ -1,5 +1,6 @@
 # Problem: Count Capital Letters in String
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Solves the Count Capital Letters in String problem
 # Topic: strings
 # Description:
