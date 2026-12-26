@@ -16,6 +16,7 @@
 # Status: ✅ SOLVED
 
 def backspaceStringCompare(s, t):
+    """Return True if two strings are equal after applying '#' backspaces."""
     def processString(string):
         result = []
         for char in string:
