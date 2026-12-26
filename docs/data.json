@@ -7303,13 +7303,13 @@
     "problemKey": "title:sum of even and odd numbers",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Math"
     ],
     "note": "Separately sums even and odd values from a list.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice419.py",
     "path": "solutions/python/practice419.py",
