@@ -32,6 +32,7 @@ Therefore, we return false.
 # Note: Checks whether a number's representation is palindromic in every base from 2 to n - 2.
 class Solution:
     def isStrictlyPalindromic(self, n: int) -> bool:
+        """Return True if n is palindromic in every base from 2 to n - 2."""
         if n == 0:
             return True
         for i in range(2, n-1):
