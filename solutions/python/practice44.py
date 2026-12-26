@@ -6,6 +6,7 @@
 
 class Solution(object):
     def wordPattern(self, pattern, s):
+        """Return True if string s follows the same bijection as pattern."""
         mapped = {}
         words = s.split() if ' ' in s else list(s)
         for i, l in enumerate(pattern):
