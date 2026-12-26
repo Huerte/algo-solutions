@@ -5,6 +5,7 @@
 
 class Solution(object):
     def subsets(self, nums):
+        """Return all possible subsets (the power set) of nums."""
         res = [[]]
 
         for i in range(len(nums)):
