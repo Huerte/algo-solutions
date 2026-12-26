@@ -15,6 +15,7 @@
 from math import log10, ceil
 
 def multiplicative_persistence(n):
+    """Return the number of times digits of n must be multiplied to reach a single digit."""
     if n < 10:
         return 0
     
