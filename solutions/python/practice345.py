@@ -1,5 +1,6 @@
 # Problem: Count Even Letters
-# Source:
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Counts letters with even frequency using Counter
 from collections import Counter
 class Solution:
