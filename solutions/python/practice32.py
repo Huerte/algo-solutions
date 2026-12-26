@@ -20,6 +20,7 @@
 
 class Solution(object):
     def maxProfit(self, prices):
+        """Return the maximum profit from one buy and one sell transaction."""
         if not prices or len(prices) < 2:
             return 0
             
