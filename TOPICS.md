@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 234
+- **Easy**: 235
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 25
+- **Unspecified**: 24
 
 ## Array
 
@@ -284,7 +284,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Count Binary Substrings | python | Easy | [practice275.py](solutions/python/practice275.py) | Complete |
 | Count Capital Letters in String | cpp | Easy | [practice13.cpp](solutions/cpp/practice13.cpp) | Complete |
 | Count Capital Letters in String | python | Unspecified | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Count Even Letters | python | Unspecified | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Count Even Letters | python | Easy | [practice345.py](solutions/python/practice345.py) | Complete |
 | Counting Words With a Given Prefix | python | Easy | [practice325.py](solutions/python/practice325.py) | Complete |
 | Create Phone Number | python | Medium (6 kyu) | [practice40.py](solutions/python/practice40.py) | Complete |
 | Data Reverse | python | Medium (6 kyu) | [practice217.py](solutions/python/practice217.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 50
+**Total needing attention:** 49
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -513,7 +513,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
-| Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Distances | python | [practice356.py](solutions/python/practice356.py) | Incomplete Header (Note or Topic (missing)) |
 | Fair Rations | python | [practice357.py](solutions/python/practice357.py) | Incomplete Header (Note or Topic (missing)) |
