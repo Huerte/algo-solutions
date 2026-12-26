@@ -35,6 +35,7 @@ def reverseN(n: int):
     return -result if n < 0 else result
 
 def reverseNOptimized(x: int):
+    """Reverse the digits of an integer while preserving its sign."""
     if x == 0:
         return 0
         
