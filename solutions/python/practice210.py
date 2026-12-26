@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Generates an N x N multiplication table using the multiples of each row number.
 def multiplication_table(size):
+    """Return a multiplication table with the given number of rows and columns."""
     adder = 1
     arr = []
     for _ in range(size):
