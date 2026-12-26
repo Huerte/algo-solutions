@@ -13,6 +13,7 @@
 # Status: ✅ SOLVED
 
 def bigger_price(limit: int, data: list[dict]) -> list[dict]:
+    """Return the top limit most expensive items from data sorted by descending price."""
     if limit <= 0 or not data:
         return []
 
