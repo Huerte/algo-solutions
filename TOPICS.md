@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 242
-- **Medium**: 143
+- **Easy**: 244
+- **Medium**: 144
 - **Hard**: 21
-- **Unspecified**: 17
+- **Unspecified**: 14
 
 ## Array
 
@@ -106,7 +106,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Rotate Array | python | Medium | [practice350.py](solutions/python/practice350.py) | Complete |
 | Rotate Array by One | python | Easy (Basic) | [practice373.py](solutions/python/practice373.py) | Complete |
 | Rotate List | python | Medium | [practice14.py](solutions/python/practice14.py) | Complete |
-| Rotate List by N Steps | python | Unspecified | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Rotate List by N Steps | python | Easy | [practice47.py](solutions/python/practice47.py) | Complete |
 | Rotting Oranges | python | Medium | [practice435.py](solutions/python/practice435.py) | Complete |
 | Running Sum of 1d Array | cpp | Easy | [practice11.cpp](solutions/cpp/practice11.cpp) | Complete |
 | Running Sum of 1d Array | python | Easy | [practice154.py](solutions/python/practice154.py) | Complete |
@@ -283,7 +283,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Convert PascalCase string into snake_case | python | Medium (5 kyu) | [practice392.py](solutions/python/practice392.py) | Complete |
 | Count Binary Substrings | python | Easy | [practice275.py](solutions/python/practice275.py) | Complete |
 | Count Capital Letters in String | cpp | Easy | [practice13.cpp](solutions/cpp/practice13.cpp) | Complete |
-| Count Capital Letters in String | python | Unspecified | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Count Capital Letters in String | python | Easy | [practice4.py](solutions/python/practice4.py) | Complete |
 | Count Even Letters | python | Easy | [practice345.py](solutions/python/practice345.py) | Complete |
 | Counting Words With a Given Prefix | python | Easy | [practice325.py](solutions/python/practice325.py) | Complete |
 | Create Phone Number | python | Medium (6 kyu) | [practice40.py](solutions/python/practice40.py) | Complete |
@@ -471,7 +471,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Row with Max 1s | python | Medium | [practice352.py](solutions/python/practice352.py) | Complete |
 | Running Time of Algorithms | python | Easy | [practice383.py](solutions/python/practice383.py) | Complete |
 | Sequence Equation | python | Easy | [practice299.py](solutions/python/practice299.py) | Complete |
-| Shortest Escape Path | python | Unspecified | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Shortest Escape Path | python | Medium | [practice404.py](solutions/python/practice404.py) | Complete |
 | Simple Encryption #1 - Alternating Split | python | Medium (6 kyu) | [practice213.py](solutions/python/practice213.py) | Complete |
 | Singly Linked List Implementation | python | Unspecified | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Smallest Positive Missing | python | Easy | [practice351.py](solutions/python/practice351.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 42
+**Total needing attention:** 39
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -526,10 +526,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
 | Combination Sum | python | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
-| Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Shortest Escape Path | python | [practice404.py](solutions/python/practice404.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
-| Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Average Without Min and Max | python | [practice54.py](solutions/python/practice54.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
