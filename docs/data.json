@@ -7106,7 +7106,7 @@
       "Linked Lists"
     ],
     "note": "Removes duplicate values from a sorted linked list while keeping one occurrence of each value.",
-    "lines": 56,
+    "lines": 57,
     "hasTest": true,
     "testPath": "tests/python/test_practice41.py",
     "path": "solutions/python/practice41.py",
@@ -7808,7 +7808,7 @@
       "Strings"
     ],
     "note": "Translate each word to Morse and count distinct codes with a set Complexity: O(total letters) time and space",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice46.py",
     "path": "solutions/python/practice46.py",
