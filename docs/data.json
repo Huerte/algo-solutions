@@ -8253,7 +8253,7 @@
       "Searching"
     ],
     "note": "Finds the closest integer to the target, choosing the smaller value in case of a tie. Description: Given a set of integers and a target value, find the value in the set that is closest to the target. If the target is equidistant from two values, return the smaller one. If the target is already in the set, return the target.",
-    "lines": 46,
+    "lines": 47,
     "hasTest": true,
     "testPath": "tests/python/test_practice74.py",
     "path": "solutions/python/practice74.py",
@@ -8273,7 +8273,7 @@
       "General"
     ],
     "note": "Counts how many times the digits must be multiplied to reduce a number to one digit. Description: Given a positive integer n, repeatedly multiply its digits until you get a single digit. Return the number of steps it takes to reach a single digit.",
-    "lines": 34,
+    "lines": 35,
     "hasTest": true,
     "testPath": "tests/python/test_practice75.py",
     "path": "solutions/python/practice75.py",
@@ -8293,7 +8293,7 @@
       "General"
     ],
     "note": "Solves the Sqrt(x) problem Description: Given a non-negative integer x, return the square root of x rounded down to the nearest integer. Since the return type is an integer, the decimal digits are truncated, and only the integer part of the result is returned.",
-    "lines": 35,
+    "lines": 36,
     "hasTest": true,
     "testPath": "tests/python/test_practice76.py",
     "path": "solutions/python/practice76.py",
