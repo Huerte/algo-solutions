@@ -9,6 +9,7 @@ class ListNode:
         self.next = next
 
 def to_list(node):
+    """Convert a linked list starting at node into a Python list of values."""
     arr = []
     while node:
         arr.append(node.val)
