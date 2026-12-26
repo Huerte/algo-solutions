@@ -15,6 +15,7 @@
 # Status: ✅ SOLVED
 
 def changing_direction(elements: list[int]) -> int:
+    """Count how many times the sequence changes direction between increasing and decreasing."""
     if len(elements) < 2:
         return 0
 
