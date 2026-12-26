@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 241
+- **Easy**: 242
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 18
+- **Unspecified**: 17
 
 ## Array
 
@@ -466,7 +466,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Polish Alphabet Converter | python | Easy (8 kyu) | [practice387.py](solutions/python/practice387.py) | Complete |
 | Pow(x, n) | python | Medium | [practice82.py](solutions/python/practice82.py) | Complete |
 | Print n to 1 without loop | python | Easy (Basic) | [practice348.py](solutions/python/practice348.py) | Complete |
-| Punctuation Score | python | Unspecified | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Punctuation Score | python | Easy | [practice284.py](solutions/python/practice284.py) | Complete |
 | Return pyramids | python | Easy (7 kyu) | [practice400.py](solutions/python/practice400.py) | Complete |
 | Row with Max 1s | python | Medium | [practice352.py](solutions/python/practice352.py) | Complete |
 | Running Time of Algorithms | python | Easy | [practice383.py](solutions/python/practice383.py) | Complete |
@@ -497,14 +497,13 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 43
+**Total needing attention:** 42
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
-| Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
