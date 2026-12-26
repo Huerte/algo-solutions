@@ -1,5 +1,5 @@
 import { knownCommentPrefix } from "./highlighter.js";
-import { REPO_ROOT_URL, REPO_SLUG } from "./languages.js";
+import { REPO_ROOT_URL } from "./languages.js";
 
 // Must match PLACEHOLDER_AUTHOR in scripts/solution_files.py, which CI rejects.
 const PLACEHOLDER_AUTHOR = "your-github-username";
@@ -8,8 +8,8 @@ const NOTE_PLACEHOLDER = "<explain how your solution works>";
 const MAX_URL_LENGTH = 7500;
 const USERNAME = /^[a-z0-9](?:[a-z0-9-]{0,38})$/i;
 
-/** Languages the site can test without a server. */
-export const BROWSER_LANGUAGES = new Set(["python", "javascript", "typescript"]);
+// Languages whose function lines can be copied as they are. Others start from the comments alone.
+const SKELETON_LANGUAGES = new Set(["python", "javascript", "typescript", "php"]);
 
 function buildDraft(mainPath, language, extra = []) {
     // OCaml only has block comments.
@@ -33,6 +33,7 @@ function buildDraft(mainPath, language, extra = []) {
 
 /** Empty versions of the functions and classes the test calls. */
 function skeleton(language, mainCode, testCode) {
+    if (!SKELETON_LANGUAGES.has(language) || !testCode) return "";
     const isUsed = (name) => new RegExp(`\\b${name.replace(/\$/g, "\\$")}\\b`).test(testCode);
     const lines = mainCode.replace(/^\uFEFF/, "").split(/\r?\n/);
     const parts = [];
@@ -66,10 +67,11 @@ function skeleton(language, mainCode, testCode) {
     return parts.join("\n");
 }
 
-/** What the test page's editor opens with. */
+/** What the editor opens with. */
 export function starterCode({ mainPath, language, mainCode, testCode }) {
     const body = skeleton(language, mainCode, testCode);
-    const extra = body ? [] : ["The test runs your whole file and checks what it prints, so read the test first."];
+    const isScript = !body && testCode && SKELETON_LANGUAGES.has(language);
+    const extra = !isScript ? [] : ["The test runs your whole file and checks what it prints, so read the test first."];
     return buildDraft(mainPath, language, extra) + body;
 }
 
@@ -83,19 +85,20 @@ export function isUsername(value) {
 }
 
 function codeOnly(code, language) {
-    const prefixes = language === "python" ? ["#"] : ["//", "/*", "* ", "*/"];
+    const line = knownCommentPrefix(language) || "//";
+    const prefixes = line === "//" ? ["//", "/*", "* ", "*/"] : [line];
     return code.replace(/^\uFEFF/, "").split(/\r?\n/)
-        .filter((line) => !prefixes.some((prefix) => line.trim().startsWith(prefix)))
+        .filter((text) => !prefixes.some((prefix) => text.trim().startsWith(prefix)))
         .join("").replace(/\s+/g, "");
 }
 
 /** What the header check would reject, in the reader's words. */
-export function findProblems({ code, username, language, mainCode }) {
-    const prefix = language === "python" ? "#" : "(?://|\\*|/\\*+)";
-    const note = new RegExp(`^\\s*${prefix}\\s*Note\\s*:\\s*(.*?)\\s*(?:\\*/)?\\s*$`, "i");
+export function findProblems({ code, username, language, mainCode, starter }) {
+    const note = new RegExp(`^\\s*(?://|#|--|\\*|/\\*+)\\s*Note\\s*:\\s*(.*?)\\s*(?:\\*/)?\\s*$`, "i");
     const notes = code.split(/\r?\n/).slice(0, 30).map((line) => note.exec(line)?.[1]).filter(Boolean);
     return [
         !notes.some((text) => !text.startsWith("<")) && "Explain your approach in the Note: line at the top.",
+        codeOnly(code, language) === codeOnly(starter, language) && "Write your solution in the editor.",
         codeOnly(code, language) === codeOnly(mainCode, language) && "This is the same code as the main solution. Write your own.",
         !isUsername(username) && "Enter your GitHub username.",
     ].filter(Boolean);
@@ -118,20 +121,6 @@ export function editUrl(path) {
     return `${REPO_ROOT_URL}/edit/main/${path.split("/").map(encodeURIComponent).join("/")}`;
 }
 
-/** The "new file" page with a starter comment, for languages the site cannot test. */
-export function communityUrl(mainPath, language) {
-    return newFileUrl(mainPath, PLACEHOLDER_AUTHOR, buildDraft(mainPath, language));
-}
-
-export function tryHref(mainPath) {
-    return `try.html?file=${encodeURIComponent(mainPath)}`;
-}
-
-/** An online editor with every language installed; see .devcontainer/. */
-export function codespacesUrl() {
-    return `https://codespaces.new/${REPO_SLUG}?quickstart=1`;
-}
-
-export function startCommand(mainPath) {
-    return `python scripts/my_solution.py start ${mainPath}`;
+export function writeHref(mainPath) {
+    return `write.html?file=${encodeURIComponent(mainPath)}`;
 }

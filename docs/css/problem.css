@@ -155,37 +155,6 @@
     text-decoration: none;
 }
 
-.more-ways {
-    margin-top: 16px;
-    color: var(--text-soft);
-    font-size: 14px;
-}
-
-.more-ways summary {
-    cursor: pointer;
-}
-
-.more-ways p {
-    margin-top: 8px;
-}
-
-.command {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 8px 12px;
-    border-radius: 6px;
-    background: var(--canvas);
-}
-
-.command button {
-    display: inline-flex;
-    flex-shrink: 0;
-    align-items: center;
-    gap: 6px;
-}
-
 .hint {
     margin-top: 10px;
     color: var(--text-muted);

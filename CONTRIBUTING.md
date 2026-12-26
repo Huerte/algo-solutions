@@ -71,22 +71,16 @@ Already solved a problem that is here, or want to try one? Add **your own soluti
 
 ### What to do
 
-Pick the way that suits you. All three run the same test.
+1. Open the problem, choose your language, and click **Write your solution**.
+2. Explain your approach in the `Note:` line and write your code.
+3. Enter your GitHub username and click **Submit on GitHub**.
+4. GitHub opens with your file filled in. Commit it and open the pull request.
 
-**On the website (Python, JavaScript, TypeScript):** nothing to install.
-1. Open the problem, choose the language, and click **Write and test it here**.
-2. Write your code and click **Run test** until it passes.
-3. Enter your GitHub username and click **Submit on GitHub**. Commit the file there and open the pull request.
+You don't need to install or run anything. **The pull request runs the test for you.** If a check fails, open it to see why, then edit your file in the same pull request and it runs again. On your first pull request, the checks start after a maintainer approves them.
 
-A few tests can't run in a browser. The page tells you when that happens.
+A maintainer reviews your solution once the checks pass.
 
-**In GitHub Codespaces (every language):** a full editor in your browser, with everything installed. It uses your own free monthly Codespaces hours.
-1. Open the problem and click the Codespaces link. The first start takes a few minutes.
-2. Create your file: `python scripts/my_solution.py start solutions/<language>/practice<n>.<ext>`
-3. Write your code, then test it: `python scripts/my_solution.py test`
-4. Commit your file and open the pull request from the **Source Control** panel.
-
-**On your computer:** use the same two commands, and add `--user <your-github-username>` to the first one. You need Python, `pytest` for Python solutions, and the tools for your language.
+Prefer your own editor? Fork the repository, add your file there, and open a pull request as usual.
 
 Your file is saved here:
 

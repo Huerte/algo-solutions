@@ -82,7 +82,7 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 
 ### Add your own solution to an existing problem
 
-Every problem here is open for your own solution. It doesn't have to beat the one already there. Pick a problem on the [website](https://huerte.github.io/algo-solutions/), then write it, test it, and submit it without installing anything. Python, JavaScript, and TypeScript run right on the site, and every other language runs in [GitHub Codespaces](https://codespaces.new/Huerte/algo-solutions?quickstart=1). It is saved as `solutions/<language>/community/practice<n>/<your-github-username>.<ext>`, so it never conflicts with anyone else's work. Read the [rules](CONTRIBUTING.md#2-add-your-own-solution-to-an-existing-problem).
+Every problem here is open for your own solution. It doesn't have to beat the one already there. Pick a problem on the [website](https://huerte.github.io/algo-solutions/), then write it and submit it right there, without installing anything. Your pull request runs the test for you. Your file is saved as `solutions/<language>/community/practice<n>/<your-github-username>.<ext>`, so it never conflicts with anyone else's work. Read the [rules](CONTRIBUTING.md#2-add-your-own-solution-to-an-existing-problem).
 
 ### Adding a language
 

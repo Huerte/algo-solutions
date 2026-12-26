@@ -8,8 +8,7 @@ A static site for browsing algorithm solutions and comparing them across languag
 - Search (`/` shortcut) and filters for topic, language, difficulty, platform, and status, all kept in the URL
 - Solved checkmarks, stored only in the visitor's browser
 - Side-by-side comparison of any two versions
-- A test page for Python, JavaScript, and TypeScript: write a solution, run the repository's own test in the browser, and submit it on GitHub
-- A GitHub Codespaces link with every language installed, for the rest
+- An editor for writing your own solution in any language here and submitting it on GitHub, where the pull request checks test it
 
 ## How to Update the Solution Index
 
@@ -55,21 +54,18 @@ Add `Problem`, `Source`, and `Topics` or `Note` headers at the top of each solut
 docs/
 ├── index.html            Problem list
 ├── problem.html          One problem and its code
-├── try.html              Write, test, and submit a solution
+├── write.html            Write and submit a solution
 ├── css/
 │   ├── base.css          Colours, header, shared controls
 │   ├── index.css
 │   ├── problem.css
-│   └── try.css
+│   └── write.css
 ├── js/
 │   ├── index-page.js     Problem list behaviour
 │   ├── problem-page.js   Problem page behaviour
 │   ├── data-store.js     Loads, groups, filters, and sorts problems
 │   ├── community.js      Starter code, submit checks, and GitHub links
-│   ├── try-page.js       Test page behaviour
-│   ├── test-worker.js    Runs a test away from the page, so it can be stopped
-│   ├── python-runner.js  Python tests, using Pyodide
-│   ├── js-runner.js      JavaScript and TypeScript tests, using Sucrase
+│   ├── write-page.js     Editor page behaviour
 │   ├── progress.js       Solved checkmarks
 │   ├── url-state.js      Filters in the URL
 │   ├── popover.js

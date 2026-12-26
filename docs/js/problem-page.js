@@ -1,7 +1,7 @@
 import { SolutionStore } from "./data-store.js";
 import { renderHighlightedCode } from "./highlighter.js";
 import { ICONS } from "./icons.js";
-import { BROWSER_LANGUAGES, codespacesUrl, communityFolder, communityUrl, startCommand, tryHref } from "./community.js";
+import { communityFolder, writeHref } from "./community.js";
 import { escapeHtml, getLanguageLabel, isSafeHttpUrl, repoFileUrl } from "./languages.js";
 import { loadSolved, setSolved } from "./progress.js";
 import { difficultyHtml, updateRepoLinks } from "./shared.js";
@@ -44,7 +44,6 @@ function detailsHtml() {
     const platform = source.platform === "Unspecified" ? "the original site" : source.platform;
     const siblings = siblingsOf(active.mainPath);
     const main = findVersion(active.mainPath);
-    const canTryHere = BROWSER_LANGUAGES.has(active.language) && Boolean(main.testPath);
 
     return `
         <section class="panel details">
@@ -68,17 +67,8 @@ function detailsHtml() {
                 </ul>` : ""}
 
             <h2>Solve it your way</h2>
-            <p>Add your own ${escapeHtml(getLanguageLabel(active.language))} solution. It doesn't have to beat this one. ${main.hasTest ? "The existing test checks it for you." : "This one has no test yet, so your pull request needs to add one."}</p>
-            <p>${canTryHere
-        ? `<a class="primary-btn" href="${escapeHtml(tryHref(active.mainPath))}">Write and test it here</a>`
-        : `<a class="primary-btn" href="${escapeHtml(codespacesUrl())}" target="_blank" rel="noopener noreferrer">Write and test in Codespaces</a>`}</p>
-            <details class="more-ways" ${canTryHere ? "" : "open"}>
-                <summary>${canTryHere ? "Other ways to add it" : "How Codespaces works"}</summary>
-                <p>${canTryHere ? `<a href="${escapeHtml(codespacesUrl())}" target="_blank" rel="noopener noreferrer">GitHub Codespaces</a> opens` : "Codespaces opens"} a full editor in your browser with ${escapeHtml(getLanguageLabel(active.language))} installed. It is free up to a monthly limit. Run this there to create your file:</p>
-                <p class="command"><code>${escapeHtml(startCommand(active.mainPath))}</code> <button type="button" data-copy-text="${escapeHtml(startCommand(active.mainPath))}">${ICONS.copy} <span aria-live="polite">Copy</span></button></p>
-                <p>Then test it with <code>python scripts/my_solution.py test</code>.</p>
-                <p>Already tested it somewhere else? <a href="${escapeHtml(communityUrl(active.mainPath, active.language))}" target="_blank" rel="noopener noreferrer">Add the file on GitHub</a>.</p>
-            </details>
+            <p>Add your own ${escapeHtml(getLanguageLabel(active.language))} solution. It doesn't have to beat this one. ${main.hasTest ? "The pull request runs the existing test for you." : "This one has no test yet, so your pull request needs to add one."}</p>
+            <p><a class="primary-btn" href="${escapeHtml(writeHref(active.mainPath))}">Write your solution</a></p>
             <p class="hint">Saved in <code>${escapeHtml(communityFolder(active.mainPath))}/</code>, named after your GitHub username. <a href="${escapeHtml(repoFileUrl("CONTRIBUTING.md"))}#2-add-your-own-solution-to-an-existing-problem" target="_blank" rel="noopener noreferrer">Read the rules</a></p>
             <p class="hint">Using a language that isn't here yet? <a href="${escapeHtml(repoFileUrl("CONTRIBUTING.md"))}#1-how-to-name-and-place-a-solution-file" target="_blank" rel="noopener noreferrer">Add it as a new solution</a>.</p>
         </section>`;
@@ -149,7 +139,7 @@ function open(path) {
 async function copy(button) {
     const label = button.querySelector("span");
     try {
-        await navigator.clipboard.writeText(button.dataset.copyText || await store.getCode(button.dataset.copy));
+        await navigator.clipboard.writeText(await store.getCode(button.dataset.copy));
         label.textContent = "Copied";
     } catch {
         label.textContent = "Copy failed";
@@ -165,7 +155,7 @@ function bindEvents() {
             const { open: path } = button.dataset;
             open(path);
             workspace.querySelector(`[data-open="${CSS.escape(path)}"]`)?.focus();
-        } else if (button.dataset.copy || button.dataset.copyText) {
+        } else if (button.dataset.copy) {
             copy(button);
         } else if ("compare" in button.dataset) {
             isComparing = !isComparing;
