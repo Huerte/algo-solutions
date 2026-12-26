@@ -6,6 +6,7 @@
 
 class Solution(object):
     def uniqueMorseRepresentations(self, words):
+        """Count distinct Morse code transformations among the given words."""
         morse = [".-","-...","-.-.","-..",".","..-.","--.","....","..",".---","-.-",".-..","--","-.","---",".--.","--.-",".-.","...","-","..-","...-",".--","-..-","-.--","--.."]
         
         result = []
