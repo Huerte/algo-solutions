@@ -18,6 +18,7 @@
 # Status: ✅ SOLVED
 
 def equalDivisiblePairs(arr, k):
+    """Count index pairs (i, j) with equal values whose index product is divisible by k."""
     if not arr or len(arr) < 2:
         return 0
         
