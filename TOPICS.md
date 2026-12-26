@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 235
+- **Easy**: 237
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 24
+- **Unspecified**: 22
 
 ## Array
 
@@ -230,7 +230,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Square Root | python | Easy | [practice372.py](solutions/python/practice372.py) | Complete |
 | Strictly Palindromic Number | python | Medium | [practice33.py](solutions/python/practice33.py) | Complete |
 | Sum of Digits / Digital Root | python | Medium (6 kyu) | [practice78.py](solutions/python/practice78.py) | Complete |
-| Sum of Even and Odd Numbers | python | Unspecified | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Sum of Even and Odd Numbers | python | Easy | [practice419.py](solutions/python/practice419.py) | Complete |
 | Sum of Multiples | python | Easy | [practice185.py](solutions/python/practice185.py) | Complete |
 | Sum of Multiples of 3 and 5 | python | Easy | [practice42.py](solutions/python/practice42.py) | Complete |
 | Sum of Odd Cubed Numbers | python | Easy (7 kyu) | [practice222.py](solutions/python/practice222.py) | Complete |
@@ -399,7 +399,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Combinations | python | Medium | [practice363.py](solutions/python/practice363.py) | Incomplete Header (Note or Topic (missing)) |
 | Company Logo | python | Medium | [practice171.py](solutions/python/practice171.py) | Complete |
 | Container With Most Water | python | Medium | [practice412.py](solutions/python/practice412.py) | Complete |
-| Cookies | python | Unspecified | [practice395.py](solutions/python/practice395.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Cookies | python | Easy | [practice395.py](solutions/python/practice395.py) | Complete |
 | Count and Say | python | Medium | [practice315.py](solutions/python/practice315.py) | Complete |
 | Count Asterisks | python | Easy | [practice150.py](solutions/python/practice150.py) | Complete |
 | Count Good Triplets | python | Easy | [practice188.py](solutions/python/practice188.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 49
+**Total needing attention:** 47
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -527,7 +527,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
-| Cookies | python | [practice395.py](solutions/python/practice395.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Combination Sum | python | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Capital Letters in String | python | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -535,7 +534,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
