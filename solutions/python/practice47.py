@@ -1,5 +1,6 @@
 # Problem: Rotate List by N Steps
-# Source: 
+# Source: Practice problem
+# Difficulty: Easy
 # Note: Rotates elements of a list by n steps
 #     """Rotate the elements of lst by n steps.
 
