@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 239
+- **Easy**: 241
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 20
+- **Unspecified**: 18
 
 ## Array
 
@@ -234,7 +234,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sum of Multiples | python | Easy | [practice185.py](solutions/python/practice185.py) | Complete |
 | Sum of Multiples of 3 and 5 | python | Easy | [practice42.py](solutions/python/practice42.py) | Complete |
 | Sum of Odd Cubed Numbers | python | Easy (7 kyu) | [practice222.py](solutions/python/practice222.py) | Complete |
-| Sum of Ones in Binary | python | Unspecified | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Sum of Ones in Binary | python | Easy | [practice25.py](solutions/python/practice25.py) | Complete |
 | Sum of Pairs | python | Medium (5 kyu) | [practice403.py](solutions/python/practice403.py) | Complete |
 | Sum of Values at Indices With K Set Bits | python | Easy | [practice324.py](solutions/python/practice324.py) | Complete |
 | Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!! | python | Medium (6 kyu) | [practice212.py](solutions/python/practice212.py) | Complete |
@@ -265,7 +265,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Alternating Characters | python | Easy | [practice360.py](solutions/python/practice360.py) | Incomplete Header (Note or Topic (missing)) |
 | Backspace String Compare | python | Easy | [practice58.py](solutions/python/practice58.py) | Complete |
 | Backspaces in string | python | Medium (6 kyu) | [practice271.py](solutions/python/practice271.py) | Complete |
-| Binary Palindrome | python | Unspecified | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Binary Palindrome | python | Easy | [practice27.py](solutions/python/practice27.py) | Complete |
 | Buddy Strings Challenge | python | Easy | [practice107.py](solutions/python/practice107.py) | Complete |
 | Build Tower | python | Medium (6 kyu) | [practice432.py](solutions/python/practice432.py) | Complete |
 | Calculate Digit Sum of a String | haskell | Easy | [practice1.hs](solutions/haskell/practice1.hs) | Complete |
@@ -497,15 +497,13 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 45
+**Total needing attention:** 43
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
-| Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
