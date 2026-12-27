@@ -2,6 +2,7 @@
 # Source: https://leetcode.com/problems/missing-number/
 # Difficulty: Easy
 # Note: Sorts the array, then scans neighbouring elements for the first gap; the missing number is one more than the element before the gap
+"""Find the missing number in a sequence by sorting and scanning for the first gap."""
 
 n = int(input('Enter the number of elements: '))
 print(f'Enter {n} elements (between 1 and {n + 1}): ')
