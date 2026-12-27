@@ -5,6 +5,12 @@
 
 class Solution(object):
     def xorOperation(self, n, start):
+        """Return the bitwise XOR of start + 2 * i for i in range(n).
+
+        Complexity:
+            Time: O(n) to generate and XOR all n elements.
+            Space: O(n) to store the intermediate array.
+        """
         arr = []
         i = 0
         while len(arr) < n:
