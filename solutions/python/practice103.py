@@ -16,6 +16,13 @@
 #   Output: 91
 #   Explanation: Count numbers 0..99 with unique digits. Only 11, 22, ..., 99  are excluded -> 100 - 9 = 91.
 
+"""Count integers in [0, 10^n) whose decimal digits are all distinct.
+
+Complexity:
+    Time: O(10^n * n) to stringify and check digit uniqueness for each candidate.
+    Space: O(n) for the temporary string and set of digits.
+"""
+
 n = int(input('Enter an integer: '))
 ctr = 0
 digits_range = int('9' * n)
