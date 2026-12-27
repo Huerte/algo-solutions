@@ -5,6 +5,12 @@
 
 class Solution(object):
     def smallerNumbersThanCurrent(self, nums):
+        """Count how many elements in nums are strictly smaller than each element.
+
+        Complexity:
+            Time: O(n^2) using nested loops over nums.
+            Space: O(1) auxiliary space (excluding the output list).
+        """
         res = [0] * len(nums)
         
         for i in range(len(nums)):
