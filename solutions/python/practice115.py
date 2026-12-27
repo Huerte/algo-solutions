@@ -2,6 +2,13 @@
 # Source: https://leetcode.com/problems/most-frequent-even-element/
 # Difficulty: Easy
 # Topic: Hash Map / Set
+"""Find the most frequent even integer, breaking ties by choosing the smallest value.
+
+Complexity:
+    Time: O(n) to count frequencies and scan distinct entries.
+    Space: O(n) for the frequency dictionary.
+"""
+
 n = int(input('Enter the number of integers: '))
 print(f'Enter {n} integers:')
 
