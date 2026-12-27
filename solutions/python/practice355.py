@@ -1,6 +1,8 @@
 # Problem: Vowel and Consonant Counter
-# Source: 
-# Note: Counts vowels and consonants in text
+# Source: Unknown (custom/unlinked problem — counts vowels and consonants across n input lines and prints the product)
+# Difficulty: Easy
+# Topic: Strings, Loops
+# Note: Reads n lines of text, counts total vowels and lowercase ASCII consonants, prints running totals per line, and finally prints their product.
 n = int(input()) # "àç_èç_è_(-'(çè_-çàà)ç_è(_-v çè- çàè_-ponctuation"
 v, c = 0, 0
 for i in range(n):
