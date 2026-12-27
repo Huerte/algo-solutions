@@ -3,6 +3,13 @@
 # Difficulty: Easy
 # Note: Converts both arrays to sets and prints their intersection, so each common element appears once
 
+"""Print the unique common elements present in both input arrays.
+
+Complexity:
+    Time: O(n + m) on average to build both sets and compute their intersection.
+    Space: O(n + m) to store the input sets and result.
+"""
+
 n = int(input('Enter the size of the first array: '))
 print(f"Enter {n} elements of the first array (sorted):")
 arr1 = list(map(int, input().split()))
