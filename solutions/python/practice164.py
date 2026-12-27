@@ -5,7 +5,12 @@
 
 class Solution(object):
     def removeOuterParentheses(self, s):
-        
+        """Strip the outermost parentheses from each primitive valid component.
+
+        Complexity:
+            Time: O(n) single pass tracking nesting depth (note string += may reallocate).
+            Space: O(n) for the stack and output string.
+        """
         seen = []
         ans = ""
         for c in s:
