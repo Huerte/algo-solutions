@@ -147,3 +147,11 @@ Distributed under the MIT License. See `LICENSE` for details.
 ---
 
 &copy; 2026 Huerte
+
+## Choosing a first contribution
+
+New contributors can start in one of three ways:
+
+1. Add a solution to a problem from LeetCode, Codewars, HackerRank, CheckiO, or GeeksforGeeks.
+2. Solve a problem that is already in the collection in a language that is not represented yet.
+3. Look for an open issue labelled `good first issue` if you would like a smaller, well scoped task.
