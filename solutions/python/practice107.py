@@ -3,6 +3,13 @@
 # Difficulty: Easy
 # Note: Brute force: tries swapping every pair of positions in a and checks whether the swapped string equals b
 
+"""Check whether swapping exactly two characters in string A produces string B.
+
+Complexity:
+    Time: O(n^3) because each of the O(n^2) index pairs copies and joins the array.
+    Space: O(n) for the character list and temporary swap copy.
+"""
+
 a = input('Enter string A: ')
 b = input('Enter string B: ')
 
