@@ -5,7 +5,12 @@
 
 class Solution(object):
     def balancedStringSplit(self, s):
-        
+        """Return the maximum number of balanced L/R substrings in s.
+
+        Complexity:
+            Time: O(n) for a single pass over the string.
+            Space: O(1) auxiliary space.
+        """
         count = 0
 
         r_count = 0
