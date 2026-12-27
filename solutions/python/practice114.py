@@ -5,6 +5,13 @@
 # Note: Collects the indices of all 'a' and 'b' characters and verifies that either one list is empty or the last 'a' appears before the first 'b'.
 # Time Complexity: O(n) where n is the length of the string.
 
+"""Verify that every 'a' in the input string appears before every 'b'.
+
+Complexity:
+    Time: O(n) to collect indices and compare max(a_index) with min(b_index).
+    Space: O(n) for the a_index and b_index lists.
+"""
+
 s = input('Enter the string: ')
 
 a_index = []
