@@ -3,6 +3,13 @@
 # Difficulty: Medium
 # Note: Greedy loop: halve even numbers; for odd numbers subtract 1, unless (n - 1) / 2 is odd and not 1, where adding 1 reaches a shorter chain of halvings
 
+"""Compute the minimum operations (halve, +1, or -1) to reduce n to 1.
+
+Complexity:
+    Time: O(log n) as even steps halve n and odd steps enable halving.
+    Space: O(1) auxiliary space.
+"""
+
 n = int(input('Enter a positive integer: '))
 op = 0
 while n > 1:
