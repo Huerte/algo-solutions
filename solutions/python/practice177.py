@@ -4,6 +4,7 @@
 # Note: Calculates the maximum number of water bottles that can be consumed through repeated exchanges of empty bottles.
 class Solution(object):
     def numWaterBottles(self, numBottles, numExchange):
+        """Return the maximum number of water bottles that can be drunk by exchanging empty bottles."""
         res = 0
         empty = 0
         
