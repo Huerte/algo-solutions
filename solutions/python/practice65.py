@@ -1,5 +1,7 @@
 # Problem: Frequency Counter
-# Source: 
+# Source: Unknown (custom/unlinked problem — counts string frequencies and returns them sorted by frequency descending)
+# Difficulty: Easy
+# Topic: Hash Table, Strings, Sorting
 # Note: Counts string frequencies and formats descending frequency output
 #
 # Description:
