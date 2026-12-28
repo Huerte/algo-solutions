@@ -8,7 +8,7 @@
 
 import java.util.Scanner;
 
-public class practice111 {
+public class practice11 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
