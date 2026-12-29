@@ -5,6 +5,7 @@
 # Note: Scan from the right for the first digit smaller than its neighbour (the pivot), returning -1 if there is none; swap the pivot with the rightmost larger digit, then sort the suffix ascending for the smallest larger arrangement.
 
 def next_bigger(n):
+    """Return the next larger integer formed from the same digits of n, or -1 if none exists. Time: O(d log d), Space: O(d)."""
     digits = list(str(n))
 
     i = len(digits) - 2
