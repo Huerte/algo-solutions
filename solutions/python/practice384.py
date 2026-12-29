@@ -6,6 +6,7 @@
 
 from collections import Counter
 def countingSort(arr):
+    """Return a frequency list for integer values from 0 through 100 in arr. Time: O(n), Space: O(n)."""
     res = Counter(arr)
     fin = []
     for i in range(101):
