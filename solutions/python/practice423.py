@@ -6,6 +6,7 @@
 
 
 def trap(height):
+    """Return the total volume of rainwater trapped between elevation bars using two pointers. Time: O(n), Space: O(1)."""
     left, right = 0, len(height) - 1
     left_max = right_max = 0
     water = 0
