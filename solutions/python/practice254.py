@@ -5,6 +5,7 @@
 # Note: Takes the largest coin not exceeding the remainder.
 
 def change(n):
+    """Return a greedy list of coins from [50, 20, 10, 5, 1] summing to n. Time: O(n), Space: O(n)."""
     coins = [50, 20, 10, 5, 1]
     change = []
     while n > 0:
