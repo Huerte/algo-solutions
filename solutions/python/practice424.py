@@ -4,6 +4,7 @@
 # Topic: Backtracking, String
 
 def letter_combinations(digits):
+    """Return all letter combinations represented by a string of phone digits using backtracking. Time: O(4^n * n), Space: O(n)."""
     if not digits:
         return []
 
