@@ -5,6 +5,7 @@
 # Note: Split the text into lines, find the earliest comment marker on each line, truncate there and rstrip trailing spaces, then rejoin the lines with newlines.
 
 def strip_comments(strng, markers):
+    """Strip text after the earliest comment marker on each line and trim trailing spaces. Time: O(n * m), Space: O(n)."""
     arr = [s for s in strng.split('\n')]
 
     for i in range(len(arr)):
