@@ -5,6 +5,7 @@
 # Status: ✅ Done
 
 def decode(s):
+    """Return the number of ways to decode a digit string into letters."""
     n = len(s)
     if n == 0:
         return 0
