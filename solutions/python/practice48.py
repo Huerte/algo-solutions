@@ -1,10 +1,9 @@
 # Problem: String Unscrambling
-# Source: 
+# Source: https://www.codingame.com/contribute/view/10471a9c97fbad7161b4e954a1d99fa13c9
 # Note: Solves the String Unscrambling problem
 # Description:
 # Given a scrambled string, unscramble it by taking characters at even indices first 
 # (0, 2, 4, ...) and then characters at odd indices in reverse order.
-# This appears to be a custom string manipulation problem.
 #
 # Input:
 # - A scrambled string `scrambled`
