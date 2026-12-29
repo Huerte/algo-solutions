@@ -6,6 +6,7 @@
 
 
 def is_stressful(subj: str) -> bool:
+    """Return True if subj is all caps, ends with '!!!', or contains a red-flag word after collapsing repeats. Time: O(n), Space: O(n)."""
     if subj.isupper():
         return True
     elif subj[-3:] == '!!!':
