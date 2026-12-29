@@ -5,6 +5,7 @@
 # Status: ✅ Done
 
 def min_window(s, t):
+    """Return the shortest substring of s containing all characters of t with multiplicity, or an empty string. Time: O(|s| + |t|), Space: O(|s| + |t|)."""
     if not s or not t:
         return ""
 
