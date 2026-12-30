@@ -6,6 +6,7 @@
 from collections import deque
 
 def oranges_rotting(grid):
+    """Return the minimum minutes until all fresh oranges rot using multi-source BFS, or -1 if impossible. Time: O(r * c), Space: O(r * c)."""
     rows = len(grid)
     cols = len(grid[0])
     queue = deque()
