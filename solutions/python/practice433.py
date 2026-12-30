@@ -5,6 +5,7 @@
 # Status: ✅ Done
 
 def min_jumps(arr):
+    """Return the minimum jumps needed to reach the last index using a greedy range scan, or -1 if unreachable. Time: O(n), Space: O(1)."""
     n = len(arr)
     if n <= 1:
         return 0
