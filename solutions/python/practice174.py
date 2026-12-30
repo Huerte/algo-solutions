@@ -11,6 +11,7 @@ def person_lister(f):
     
 @person_lister
 def name_format(person):
+    """Return a person's name with the appropriate title."""
     return ("Mr. " if person[3] == "M" else "Ms. ") + person[0] + " " + person[1]
 
 if __name__ == '__main__':
