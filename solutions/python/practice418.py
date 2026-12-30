@@ -5,6 +5,7 @@
 
 
 def rank_records(records):
+    """Return (rank, name, score) tuples ordered by descending score and ascending name. Time: O(n log n), Space: O(n)."""
     ranked = sorted(records, key=lambda record: (-record[1], record[0]))
     return [(position, name, score) for position, (name, score) in enumerate(ranked, start=1)]
 
