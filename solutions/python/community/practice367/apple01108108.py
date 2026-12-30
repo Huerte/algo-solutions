@@ -1,14 +1,17 @@
-# Note: Sort the values, find the smallest gap between neighbors, and keep every pair with that gap.
-
+# Note: Sort the array and scan neighboring pairs, keeping every pair tied for the smallest gap.
 
 class Solution(object):
     def minimumAbsDifference(self, arr):
-        ordered = sorted(arr)
-        pairs = list(zip(ordered, ordered[1:]))
-        smallest_gap = min(right - left for left, right in pairs)
+        arr.sort()
+        min_gap = float('inf')
+        result = []
 
-        return [
-            [left, right]
-            for left, right in pairs
-            if right - left == smallest_gap
-        ]
+        for i in range(1, len(arr)):
+            gap = arr[i] - arr[i - 1]
+            if gap < min_gap:
+                min_gap = gap
+                result = [[arr[i - 1], arr[i]]]
+            elif gap == min_gap:
+                result.append([arr[i - 1], arr[i]])
+
+        return result
