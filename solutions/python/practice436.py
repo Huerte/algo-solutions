@@ -5,6 +5,7 @@
 # Status: ✅ Done
 
 def min_eating_speed(piles, h):
+    """Return the minimum integer eating speed to finish all piles within h hours using binary search. Time: O(n log max(piles)), Space: O(1)."""
     low = 1
     high = max(piles)
     ans = high
