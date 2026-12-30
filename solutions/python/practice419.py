@@ -5,6 +5,7 @@
 
 
 def sum_even_and_odd(values):
+    """Return a tuple of (even_sum, odd_sum) for the integers in values. Time: O(n), Space: O(1)."""
     even_sum = sum(value for value in values if value % 2 == 0)
     odd_sum = sum(value for value in values if value % 2 != 0)
     return even_sum, odd_sum
