@@ -4,6 +4,7 @@
 # Topic: Graph, Topological Sort
 
 def can_finish(numCourses, prerequisites):
+    """Return True if all numCourses can be finished without a prerequisite cycle using three-state DFS. Time: O(V + E), Space: O(V + E)."""
     # build adjacency list
     graph = [[] for _ in range(numCourses)]
     for a, b in prerequisites:
