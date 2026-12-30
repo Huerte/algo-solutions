@@ -6,6 +6,7 @@
 
 
 def remove_parentheses(st):
+    """Return st with all text inside parentheses removed, including nested groups. Time: O(n), Space: O(n)."""
     result = []
     depth = 0
 
