@@ -3,6 +3,11 @@
 # Difficulty: 6 kyu
 # Note: Converts a title to title case while keeping specified minor words lowercase, except for the first word.
 def title_case(title, minor_words=''):
+    """Convert a title to title case while keeping minor words lowercase except the first word.
+
+    Time: O(n * m), where n and m are the word counts of title and minor_words
+    Space: O(n + m)
+    """
     result = []
     minors = [word.lower() for word in minor_words.split()]
     for i, word in enumerate(title.lower().split()):
