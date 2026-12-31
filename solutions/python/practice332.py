@@ -1,6 +1,8 @@
 # Problem: Jumping on the Clouds
 # Source: https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem
 # Difficulty: Easy
+# Topic: Array, Greedy
+# Note: Greedily jump 2 clouds ahead whenever safe (value 0); otherwise jump 1 cloud to minimize total jumps.
 
 def jumpingOnClouds(c):
     jumps = 0
