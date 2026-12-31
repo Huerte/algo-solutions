@@ -15,6 +15,11 @@
 # Status: ✅ SOLVED
 
 def frequency_counter(strings):
+    """Count string frequencies and format them sorted by count descending, then alphabetically.
+
+    Time: O(n + k log k), where n is the number of strings and k is the number of unique strings
+    Space: O(k)
+    """
     if not strings:
         return ""
     
