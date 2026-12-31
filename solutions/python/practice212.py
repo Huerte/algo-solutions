@@ -3,6 +3,11 @@
 # Difficulty: 6 kyu
 # Note: Finds numbers in a given range whose digits raised to consecutive powers sum to the original number.
 def sum_dig_pow(a, b):
+    """Return numbers in [a, b] equal to the sum of their digits raised to consecutive powers.
+
+    Time: O((b - a + 1) * d), where d is the max digit count
+    Space: O(r), where r is the number of matching values
+    """
     res = []
     for i in range(a, b + 1):
         temp = sum(int(num) ** (j + 1) for j, num in enumerate(str(i)))
