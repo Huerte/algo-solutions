@@ -4,6 +4,11 @@
 # Note: Returns the most frequent number in an array, choosing the largest number when frequencies are tied.
 from collections import Counter
 def highest_rank(arr):
+    """Return the most frequent element in arr, breaking ties by the largest value.
+
+    Time: O(n * k), where n is len(arr) and k is the number of unique elements
+    Space: O(n)
+    """
     return max(set(arr), key=lambda x: (Counter(arr)[x], x))
 
 print(highest_rank([1, 2, 3, 2, 1, 3, 3])) # 3
