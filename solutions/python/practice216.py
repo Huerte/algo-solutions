@@ -3,6 +3,11 @@
 # Difficulty: 6 kyu
 # Note: Calculates the total worth of Good and Evil armies and determines the winner by comparing their scores.
 def good_vs_evil(good, evil):
+    """Compare total weighted army scores for Good and Evil and return the battle outcome string.
+
+    Time: O(1)
+    Space: O(1)
+    """
     
     goods = {
         0: 1,
