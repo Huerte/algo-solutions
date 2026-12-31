@@ -7,6 +7,7 @@
 
 class Solution(object):
     def canCompleteCircuit(self, gas, cost):
+        """Return the starting gas station index to complete the circuit once, or -1 if impossible."""
         total_stations = len(gas)
         current_tank = 0
         start_index = 0
@@ -29,3 +30,4 @@ if __name__ == "__main__":
     solution = Solution()
     result = solution.canCompleteCircuit([2, 3, 4], [3, 4, 3])
     print("Result:", result)
+
