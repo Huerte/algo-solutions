@@ -13,6 +13,11 @@
 # Status: ✅ SOLVED
 
 def sol(arr):
+    """Check whether all subarrays contain the same elements regardless of order.
+
+    Time: O(m * k log k), where m is the number of subarrays and k is the max subarray length
+    Space: O(k)
+    """
     if not arr:
         return True
     
