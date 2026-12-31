@@ -25,6 +25,11 @@
 #     return arr
 
 def rotate(arr, n):
+    """Rotate list elements by n steps (positive right, negative left).
+
+    Time: O(len(arr))
+    Space: O(len(arr))
+    """
     if not arr:
         return []
     
