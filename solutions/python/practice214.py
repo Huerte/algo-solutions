@@ -3,6 +3,11 @@
 # Difficulty: 6 kyu
 # Note: Decodes Roman numerals into integers using subtraction when a smaller value precedes a larger value.
 def solution(roman : str) -> int:
+    """Convert a Roman numeral string into its integer value.
+
+    Time: O(n), where n is the length of roman
+    Space: O(1)
+    """
     
     romans = {
         'I': 1,
