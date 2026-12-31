@@ -1,5 +1,7 @@
 # Problem: String Jump Decoder
-# Source: 
+# Source: Unknown (custom string decoding problem — extract characters at even indices)
+# Difficulty: Easy
+# Topic: Strings
 # Note: Decodes string by extracting characters at even indices
 # 
 # Description:
