@@ -1,0 +1,7 @@
+const assert = require("assert");
+const { kidsWithCandies } = require("../../solutions/javascript/practice51");
+
+assert.deepStrictEqual(kidsWithCandies([2, 3, 5, 1, 3], 3), [true, true, true, false, true]);
+assert.deepStrictEqual(kidsWithCandies([4, 2, 1, 1, 2], 1), [true, false, false, false, false]);
+assert.deepStrictEqual(kidsWithCandies([12, 1, 12], 10), [true, false, true]);
+assert.deepStrictEqual(kidsWithCandies([5], 0), [true]);
