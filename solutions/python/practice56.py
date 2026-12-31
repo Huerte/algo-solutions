@@ -21,6 +21,11 @@
 import math
 
 def number_power_sum(x):
+    """Reverse the input number, raise each digit to power, and concatenate results.
+
+    Time: O(d), where d is the number of digits
+    Space: O(d)
+    """
     # Parse input
     nums = x.split(' ')
     if len(nums) != 2:
