@@ -1,5 +1,7 @@
 # Problem: Number Power Sum
-# Source: 
+# Source: Unknown (custom mathematical problem — reverse digits, raise each digit to a given power, and concatenate results)
+# Difficulty: Easy
+# Topic: Math, Strings
 # Note: Reverse digits, raise each digit to the power, and concatenate results
 #
 # Description:
