@@ -5,6 +5,7 @@
 import math
 
 def viralAdvertising(n):
+    """Return the cumulative number of ad likes after n days. Time: O(n), Space: O(1)."""
     shared = 5
     likes = 0
 
