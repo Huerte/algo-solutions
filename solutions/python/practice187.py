@@ -4,6 +4,10 @@
 # Note: Finds the maximum number of words present in any sentence using string splitting.
 class Solution(object):
     def mostWordsFound(self, sentences):
+        """Return the maximum number of words found in any single sentence.
+
+        Time: O(S), Space: O(L), where S is total characters and L is the longest sentence length.
+        """
         cur_max = float('-inf')
         for words in sentences:
             cur_max = max(cur_max, len(words.split()))
