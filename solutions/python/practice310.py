@@ -4,6 +4,7 @@
 # Note: Finds the largest subset in which no pair of elements has a sum divisible by k.
 # Other Sol
 def nonDivisibleSubset(k, s):
+    """Return the size of the largest subset with no pair summing to a multiple of k. Time: O(n + k), Space: O(k)."""
     freq = [0] * k
     for num in s:
         freq[num % k] += 1
