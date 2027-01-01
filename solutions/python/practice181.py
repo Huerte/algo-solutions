@@ -6,6 +6,10 @@
 
 class Solution(object):
     def nextGreaterElement(self, nums1, nums2):
+        """Return the next greater element in nums2 for each value in nums1, or -1 if none exists.
+
+        Time: O(m * n), Space: O(m), where m = len(nums1) and n = len(nums2).
+        """
         arr = []
 
         for i in range(len(nums1)):
