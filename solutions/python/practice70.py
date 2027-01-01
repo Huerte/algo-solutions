@@ -1,5 +1,6 @@
 # Problem: Most Frequent Even Number
-# Source: 
+# Source: https://leetcode.com/problems/most-frequent-even-element/
+# Difficulty: Easy
 # Note: Solves the Most Frequent Even Number problem
 # Description:
 # Given a list of integers, find the most frequently occurring even number. If there are multiple
