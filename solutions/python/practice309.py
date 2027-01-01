@@ -3,6 +3,7 @@
 # Difficulty: Easy
 # Note: Repeatedly removes the shortest sticks and records the number of sticks remaining before each cut.
 def cutTheSticks(arr):
+    """Return the count of remaining sticks before each cut iteration. Time: O(n^2), Space: O(n)."""
     count = [len(arr)]
     
     while arr:
