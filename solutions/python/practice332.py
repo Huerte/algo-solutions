@@ -5,6 +5,7 @@
 # Note: Greedily jump 2 clouds ahead whenever safe (value 0); otherwise jump 1 cloud to minimize total jumps.
 
 def jumpingOnClouds(c):
+    """Return the minimum jumps needed to cross safe clouds from start to end. Time: O(n), Space: O(1)."""
     jumps = 0
     
     i = 0
