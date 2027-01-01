@@ -4,6 +4,7 @@
 # Note: Rotate the array right by k positions (k reduced modulo the length), then answer each query by index
 
 def circularArrayRotation(a, k, queries):
+    """Return values at query indices after rotating array a right by k steps. Time: O(n + q), Space: O(n + q)."""
     k %= len(a)
     arr = a[-k:] + a[:-k]
     return [arr[i] for i in queries]
