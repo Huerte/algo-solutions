@@ -5,6 +5,10 @@
 
 class Solution(object):
     def restoreString(self, s, indices):
+        """Return the string restored by placing each character at its target index.
+
+        Time: O(n), Space: O(n), where n is the length of s.
+        """
         arr = [""] * len(s)
         for i, num in enumerate(indices):
             arr[num] = s[i]
