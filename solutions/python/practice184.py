@@ -5,6 +5,10 @@
 from collections import deque
 class Solution(object):
     def rangeSumBST(self, root, low, high):
+        """Return the sum of all BST node values within the inclusive range [low, high].
+
+        Time: O(n), Space: O(n), where n is the number of nodes in the tree.
+        """
         queue = deque([root])
         res = []
         while queue:
