@@ -4,6 +4,10 @@
 # Note: Counts the number of differing binary bits between start and goal to determine the minimum flips required.
 class Solution(object):
     def minBitFlips(self, start, goal):
+        """Return the minimum number of bit flips needed to convert start into goal.
+
+        Time: O(b), Space: O(b), where b is the bit length of max(start, goal).
+        """
         start_b = format(start, 'b')
         goal_b = format(goal, 'b')
 
