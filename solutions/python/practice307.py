@@ -3,6 +3,7 @@
 # Difficulty: Easy
 # Note: Finds the minimum number of page turns needed to reach a target page from either the front or the back of a book.
 def pageCount(n, p):
+    """Return the minimum page turns to reach page p from front or back. Time: O(n), Space: O(n)."""
     pages = [[i, i+1] for i in range(0, n+1, 2)]
     
     cur_min = 0
