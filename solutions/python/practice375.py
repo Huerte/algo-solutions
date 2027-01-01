@@ -4,6 +4,7 @@
 # Note: Generates a FizzBuzz sequence using coprime divisors and their corresponding words until the pattern repeats.
 from math import gcd, prod
 def fizzbuzz_plusplus(nums, words):
+    """Generate the FizzBuzz++ sequence up to the product of nums. Time: O(P * k), Space: O(P)."""
     arr = []
     for i in range(1, prod(nums) + 1):
         temp = ""
