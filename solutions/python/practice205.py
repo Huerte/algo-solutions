@@ -7,6 +7,7 @@ def is_vowel(letter):
     return letter in ['a', 'e', 'i', 'o', 'u', 'y']
 
 def score_words(words):
+    """Return the total score of words (2 for an even vowel count, 1 for odd)."""
     score = 0
     for word in words:
         num_vowels = 0
