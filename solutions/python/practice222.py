@@ -3,6 +3,7 @@
 # Difficulty: 7 kyu
 # Note: Returns the sum of cubed odd integers, or None if the array contains a non-integer value.
 def cube_odd(arr):
+    """Return the sum of cubes of odd integers, or None if any element is not an int."""
     res = 0
     
     for num in arr:
