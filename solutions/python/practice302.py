@@ -3,6 +3,7 @@
 # Difficulty: Advanced
 # Note: Finds the length of the longest strictly increasing subsequence in an array.
 def lis(arr):
+    """Return the length of the longest increasing subsequence found by greedy scans. Time: O(n^2), Space: O(n^2)."""
     ar = []
 
     for i in range(len(arr) - 1):
