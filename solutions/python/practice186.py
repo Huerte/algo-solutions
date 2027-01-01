@@ -4,6 +4,10 @@
 # Note: Counts how many digits of a number divide the original number without a remainder.
 class Solution(object):
     def countDigits(self, num):
+        """Return the count of digits in num that divide num without a remainder.
+
+        Time: O(d), Space: O(1), where d is the number of digits in num.
+        """
         count = 0
         n = num
 
