@@ -6,6 +6,10 @@
 
 class Solution(object):
     def findComplement(self, num):
+        """Return the bitwise complement of positive integer num without leading zeros.
+
+        Time: O(b), Space: O(b), where b is the bit length of num.
+        """
         bina = list(bin(num)[2:])
         for i, c in enumerate(bina):
             bina[i] = '1' if c == '0' else '0'
