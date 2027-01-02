@@ -1,9 +1,6 @@
 // Note: Track the minimum stock price seen so far while iterating through the array once. At each day, update the minimum price if a lower value is found, or update the maximum profit using currentPrice - minPrice.
 
-//
-// Write your own solution below.
-// Keep the same function or class names as solutions/java/practice3.java
-class practice3 {
+class Solution {
     public int maxProfit(int[] prices) {
         int minPrice = Integer.MAX_VALUE;
         int maxProfit = 0;
