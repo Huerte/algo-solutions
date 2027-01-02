@@ -1,8 +1,6 @@
 // Note: Use a byte slice as a stack to store the expected closing bracket for each opening bracket encountered. When a closing bracket appears, verify the stack is non-empty and its top element matches, then pop it; return true only if the stack is empty at the end.
 
-//
-// Write your own solution below.
-// Keep the same function or class names as solutions/go/practice1.go
+package main
 
 func isValid(s string) bool {
 	stack := make([]byte, 0, len(s))
