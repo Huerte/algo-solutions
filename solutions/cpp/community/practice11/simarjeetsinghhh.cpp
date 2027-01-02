@@ -1,17 +1,11 @@
-// Note: Iterate through the array starting at index 1 and accumulate the prefix sum in place by adding the previous element (nums[i - 1]) to the current element (nums[i]).
-//
-// Write your own solution below.
-// Keep the same function or class names as solutions/cpp/practice11.cpp
+// Note: Iterate through the array starting at index 1 and accumulate the prefix sum by adding the previous element (result[i - 1]) to the current element (result[i]).
+
 #include <vector>
 
-using namespace std;
-
-class Solution {
-public:
-    vector<int> runningSum(vector<int>& nums) {
-        for (int i = 1; i < nums.size(); ++i) {
-            nums[i] += nums[i - 1];
-        }
-        return nums;
+std::vector<int> runningSum(const std::vector<int>& nums) {
+    std::vector<int> result = nums;
+    for (int i = 1; i < static_cast<int>(result.size()); ++i) {
+        result[i] += result[i - 1];
     }
-};
+    return result;
+}
