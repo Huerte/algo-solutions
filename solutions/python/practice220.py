@@ -3,6 +3,7 @@
 # Difficulty: 6 kyu
 # Note: Generates a nested array with rows containing increasing numbers of 1s, from 1 to n.
 def pyramid(n):
+    """Return a pyramid of rows containing 1 to n ones."""
     res = []
     for i in range(1, n + 1):
         temp = []
