@@ -1,5 +1,7 @@
 # Problem: Character Triangle Pattern
-# Source: 
+# Source: Unknown (custom pattern-printing problem — generates a centered triangle of characters)
+# Difficulty: Easy
+# Topic: Strings, Loops, Pattern Printing
 # Note: Solves the Character Triangle Pattern problem
 # Description:
 # Given a character and a number n, print a triangle pattern where each row contains an odd number
@@ -39,3 +41,4 @@ expected_3 = " *\n***\n*****"
 expected_2 = " #\n###"
 
 # Test with n=0
+
