@@ -1,5 +1,5 @@
 # Problem: Most Frequent Even Number
-# Source: https://leetcode.com/problems/most-frequent-even-element/
+# Source: Unknown (legacy duplicate of practice115.py; returns None when no even number exists)
 # Difficulty: Easy
 # Note: Solves the Most Frequent Even Number problem
 # Description:
