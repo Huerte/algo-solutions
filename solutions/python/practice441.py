@@ -1,5 +1,6 @@
 # Problem: Calculate Digit Sum of a String
 # Source: https://leetcode.com/problems/calculate-digit-sum-of-a-string/
+# Difficulty: Easy
 # Topic: String, Simulation
 
 def digit_sum(s: str, k: int) -> str:
